@@ -15,7 +15,7 @@
                      <children>
                         <TextField fx:id="accountNameInput" prefWidth="165.0" promptText="enter name">
                            <HBox.margin>
-                              <Insets left="20.0" right="10.0" />
+                              <Insets right="10.0" />
                            </HBox.margin>
                         </TextField>
                         <TextField fx:id="accountAmountInput" prefWidth="80.0" promptText="amount">
@@ -53,6 +53,9 @@
             </VBox>
          </children>
       </HBox>
-      <Button mnemonicParsing="false" onAction="#toMain" text="Back to main" />
+      <Button mnemonicParsing="false" onAction="#goToMainScene" text="Back to main" />
    </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
 </VBox>

@@ -3,8 +3,12 @@ package org.example.budgettracker;
 import java.util.UUID;
 
 public class ExpenseCategory {
-    private final String id;
+    private String id;
     private String name;
+
+    public ExpenseCategory() {
+        super();
+    }
 
     public ExpenseCategory(String name) {
         this.id = UUID.randomUUID().toString();

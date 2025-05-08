@@ -1,1 +1,13 @@
-[{"id":"800393e9-55ad-4624-8618-5404b4e03196","name":"Cash","currentAmount":1000.0},{"id":"a20fec5a-179e-4f0c-9431-6a8ad491e8a0","name":"Revolut","currentAmount":200.0},{"id":"8b012480-e24b-49d4-98b3-35c931fa37b8","name":"Sparkasse","currentAmount":3000.0}]
+[ {
+  "id" : "88f0d877-4137-4473-bd87-63da8d4f6a04",
+  "name" : "Cash",
+  "currentAmount" : 500.0
+}, {
+  "id" : "80998dcf-2db1-4078-bc21-29fdd2e78b3e",
+  "name" : "Revolut",
+  "currentAmount" : 300.0
+}, {
+  "id" : "f6ef1ac7-0fba-49ed-9895-cf6974186f3b",
+  "name" : "Sparkasse",
+  "currentAmount" : 3000.0
+} ]

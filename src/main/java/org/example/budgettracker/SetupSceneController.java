@@ -57,7 +57,6 @@ public class SetupSceneController {
             System.out.println("Enter the correct number");
         }
 
-        dataManager.saveAccounts();
         loadAccounts();
         renderAccountsList();
 
@@ -70,7 +69,6 @@ public class SetupSceneController {
 
         dataManager.addExpenseCategory(new ExpenseCategory(categoryNameInput.getText()));
 
-        dataManager.saveExpenseCategories();
         loadExpenseCategories();
         renderExpenseCategoriesList();
 
@@ -107,7 +105,7 @@ public class SetupSceneController {
             rowContainer.getChildren().add(editButton);
             rowContainer.getChildren().add(deleteButton);
 
-            HBox.setMargin(accountName, new Insets(0,10,0,20));
+            HBox.setMargin(accountName, new Insets(0,10,0,0));
             HBox.setMargin(accountAmount, new Insets(0,10,0,0));
             HBox.setMargin(editButton, new Insets(0,10,0,0));
 
@@ -146,7 +144,7 @@ public class SetupSceneController {
         }
     }
 
-    public void toMain() {
+    public void goToMainScene() {
         model.setCurrentView(Model.View.MAIN);
     }
 

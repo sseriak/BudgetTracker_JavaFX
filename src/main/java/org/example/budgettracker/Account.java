@@ -3,9 +3,13 @@ package org.example.budgettracker;
 import java.util.UUID;
 
 public class Account {
-    private final String id;
+    private String id;
     private String name;
     private double currentAmount;
+
+    public Account() {
+        super();
+    }
 
     public Account(String name, double currentAmount) {
         this.id = UUID.randomUUID().toString();

@@ -1,0 +1,8 @@
+[ {
+  "id" : null,
+  "amount" : 100.0,
+  "date" : "2025-05-01",
+  "category" : "Food",
+  "chargedFrom" : "Cash",
+  "regular" : true
+} ]

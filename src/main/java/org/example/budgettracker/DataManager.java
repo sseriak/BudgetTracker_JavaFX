@@ -1,18 +1,21 @@
 package org.example.budgettracker;
 
 import java.io.*;
-import java.lang.reflect.Type;
 import java.util.ArrayList;
+import java.util.stream.Collectors;
 
-import com.google.gson.Gson;
-import com.google.gson.reflect.TypeToken;
+
+import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.ObjectWriter;
+import com.fasterxml.jackson.core.type.TypeReference;
 
 public class DataManager {
 
     private final String TRANSACTIONS_FILE_NAME = "src/data/transactions.json";
     private final String ACCOUNTS_FILE_NAME = "src/data/accounts.json";
     private final String CATEGORIES_FILE_NAME = "src/data/categories.json";
-    private final Gson gson = new Gson();
+
+    private final ObjectMapper objectMapper = new ObjectMapper();
 
     private final ArrayList<Transaction> transactions;
     private final ArrayList<Account> accounts;
@@ -28,6 +31,7 @@ public class DataManager {
 
     public void addTransaction(Transaction transaction) {
         transactions.add(transaction);
+        saveTransactions();
     }
 
     public void deleteTransaction(String id) {
@@ -41,7 +45,8 @@ public class DataManager {
 
     public void saveTransactions() {
         try (Writer writer = new FileWriter(TRANSACTIONS_FILE_NAME)) {
-            gson.toJson(transactions, writer);
+            ObjectWriter transactionWriter = objectMapper.writerWithDefaultPrettyPrinter();
+            transactionWriter.writeValue(writer, transactions);
             System.out.println("Transactions have been saved");
         } catch (IOException e) {
             System.err.println("Transactions saving error: " + e.getMessage());
@@ -50,8 +55,7 @@ public class DataManager {
 
     public ArrayList<Transaction> loadTransactions() {
         try (Reader reader = new FileReader(TRANSACTIONS_FILE_NAME)) {
-            Type listType = new TypeToken<ArrayList<Transaction>>() {}.getType();
-            return gson.fromJson(reader, listType);
+            return objectMapper.readValue(reader, new TypeReference<>() {});
         } catch (IOException e) {
             System.err.println("File not found or corrupted. Create a new list");
             return new ArrayList<>();
@@ -62,6 +66,7 @@ public class DataManager {
 
     public void addAccount(Account account) {
         accounts.add(account);
+        saveAccounts();
     }
 
     public void deleteAccount(String id) {
@@ -75,7 +80,7 @@ public class DataManager {
 
     public void saveAccounts() {
         try (Writer writer = new FileWriter(ACCOUNTS_FILE_NAME)) {
-            gson.toJson(accounts, writer);
+            objectMapper.writerWithDefaultPrettyPrinter().writeValue(writer, accounts);
             System.out.println("Accounts have been saved");
         } catch (IOException e) {
             System.err.println("Accounts saving error: " + e.getMessage());
@@ -84,10 +89,19 @@ public class DataManager {
 
     public ArrayList<Account> loadAccounts() {
         try (Reader reader = new FileReader(ACCOUNTS_FILE_NAME)) {
-            Type listType = new TypeToken<ArrayList<Account>>() {}.getType();
-            return gson.fromJson(reader, listType);
+            return objectMapper.readValue(reader, new TypeReference<ArrayList<Account>>() {});
         } catch (IOException e) {
             System.err.println("File not found or corrupted. Create a new list");
+            return new ArrayList<>();
+        }
+    }
+
+    public ArrayList<String> getAccountNames() {
+        if (accounts != null) {
+            return accounts.stream()
+                    .map(Account::getName)
+                    .collect(Collectors.toCollection(ArrayList::new));
+        } else {
             return new ArrayList<>();
         }
     }
@@ -96,6 +110,7 @@ public class DataManager {
 
     public void addExpenseCategory(ExpenseCategory category) {
         expenseCategories.add(category);
+        saveExpenseCategories();
     }
 
     public void deleteExpenseCategory(String id) {
@@ -109,7 +124,7 @@ public class DataManager {
 
     public void saveExpenseCategories() {
         try (Writer writer = new FileWriter(CATEGORIES_FILE_NAME)) {
-            gson.toJson(expenseCategories, writer);
+            objectMapper.writerWithDefaultPrettyPrinter().writeValue(writer, expenseCategories);
             System.out.println("Categories have been saved");
         } catch (IOException e) {
             System.err.println("Categories saving error: " + e.getMessage());
@@ -118,11 +133,21 @@ public class DataManager {
 
     public ArrayList<ExpenseCategory> loadExpenseCategories() {
         try (Reader reader = new FileReader(CATEGORIES_FILE_NAME)) {
-            Type listType = new TypeToken<ArrayList<ExpenseCategory>>() {}.getType();
-            return gson.fromJson(reader, listType);
+            return objectMapper.readValue(reader, new TypeReference<>() {});
         } catch (IOException e) {
             System.err.println("File not found or corrupted. Create a new list");
             return new ArrayList<>();
         }
+    }
+
+    public ArrayList<String> getExpenseCategoryNames() {
+        if (expenseCategories != null) {
+            return expenseCategories.stream()
+                    .map(ExpenseCategory::getName)
+                    .collect(Collectors.toCollection(ArrayList::new));
+        } else {
+            return new ArrayList<>();
+        }
+
     }
 }
