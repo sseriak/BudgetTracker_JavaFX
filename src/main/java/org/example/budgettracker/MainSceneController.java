@@ -42,6 +42,10 @@ public class MainSceneController {
     private void goToSetupScene() {
         model.setCurrentView(Model.View.SETUP);
     }
+    @FXML
+    private void goToInfoScene() {
+        model.setCurrentView(Model.View.INFO);
+    }
 
     @FXML
     private void initialize() {
@@ -63,7 +67,7 @@ public class MainSceneController {
 
     private void renderOverlay() {
         Rectangle overlay = new Rectangle();
-        overlay.setFill(Color.rgb(0, 0, 0, 0.7));
+        overlay.setFill(Color.rgb(45, 40, 62, 0.7));
         overlay.setVisible(false);
 
         Button closeIncomePopup = new Button("x");
@@ -90,7 +94,9 @@ public class MainSceneController {
             overlay.setVisible(true);
             popup.setVisible(true);
             expenseInputsContainer.setVisible(false);
+            expenseInputsContainer.setManaged(false);
             incomeInputsContainer.setVisible(true);
+            incomeInputsContainer.setManaged(true);
         });
 
         addExpenseButton.setOnAction(_ -> {
@@ -101,14 +107,18 @@ public class MainSceneController {
             overlay.setVisible(true);
             popup.setVisible(true);
             incomeInputsContainer.setVisible(false);
+            incomeInputsContainer.setManaged(false);
             expenseInputsContainer.setVisible(true);
+            expenseInputsContainer.setManaged(true);
         });
 
         closeIncomePopup.setOnAction(_ -> {
             overlay.setVisible(false);
             popup.setVisible(false);
             incomeInputsContainer.setVisible(false);
+            incomeInputsContainer.setManaged(false);
             expenseInputsContainer.setVisible(false);
+            expenseInputsContainer.setManaged(false);
         });
     }
 
@@ -139,10 +149,10 @@ public class MainSceneController {
         bottomContainer.setStyle("-fx-background-color: grey");
 
         saveNewIncomeButton.setOnAction(_ -> {
-            if (incomeAmount.getText().isBlank() || datePicker.getValue().toString().isBlank()) return;
-            dataManager.addTransaction(new Income(
+            if (incomeAmount.getText().isBlank() || datePicker.getValue() == null) return;
+            dataManager.addIncome(new Income(
                     Double.parseDouble(incomeAmount.getText()),
-                    datePicker.getValue().toString(),
+                    datePicker.getValue(),
                     false,
                     sourceOfIncome.getValue(),
                     depositToChoiceBox.getValue()
@@ -156,6 +166,10 @@ public class MainSceneController {
                     break;
                 }
             }
+
+            incomeAmount.clear();
+            datePicker.setValue(null);
+
         });
 
         return bottomContainer;
@@ -188,11 +202,11 @@ public class MainSceneController {
         bottomContainer.setStyle("-fx-background-color: grey");
 
         saveNewExpenseButton.setOnAction(_ -> {
-            if (expenseAmount.getText().isBlank() || datePicker.getValue().toString().isBlank()) return;
+            if (expenseAmount.getText().isBlank() || datePicker.getValue() == null) return;
             boolean isExpenseRegular = regularityChoiceBox.getValue().equals("Regular");
-            dataManager.addTransaction(new Expense(
+            dataManager.addExpense(new Expense(
                     Double.parseDouble(expenseAmount.getText()),
-                    datePicker.getValue().toString(),
+                    datePicker.getValue(),
                     isExpenseRegular,
                     categoryChoiceBox.getValue(),
                     chargedFromChoiceBox.getValue()
@@ -207,6 +221,9 @@ public class MainSceneController {
                     break;
                 }
             }
+
+            expenseAmount.clear();
+            datePicker.setValue(null);
         });
 
         return bottomContainer;

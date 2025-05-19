@@ -1,0 +1,43 @@
+[ {
+  "id" : "29a58311-af91-4295-af96-f97c05e4237b",
+  "amount" : 100.0,
+  "date" : [ 2025, 5, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "55ee60e4-7aa2-4d02-b3db-318add8bb8e4",
+  "amount" : 40.0,
+  "date" : [ 2025, 4, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "5e0ca8ff-f776-4a28-a8ce-73c7d14d0599",
+  "amount" : 10.0,
+  "date" : [ 2025, 4, 29 ],
+  "regular" : true,
+  "category" : "Health",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "376737c1-e542-4569-864b-3da17c24b8e9",
+  "amount" : 23.0,
+  "date" : [ 2025, 5, 13 ],
+  "regular" : true,
+  "category" : "Health",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "979eb845-4655-4ebb-8c40-2f5d6140fa0a",
+  "amount" : 12.0,
+  "date" : [ 2025, 5, 2 ],
+  "regular" : true,
+  "category" : "Health",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "f336d691-99d9-4e8b-b19e-e409d37c2f2f",
+  "amount" : 12.0,
+  "date" : [ 2025, 5, 12 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Cash"
+} ]

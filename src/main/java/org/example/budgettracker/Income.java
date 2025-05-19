@@ -1,17 +1,19 @@
 package org.example.budgettracker;
 
-import com.fasterxml.jackson.annotation.JsonTypeName;
+//import com.fasterxml.jackson.annotation.JsonTypeName;
+//
+//@JsonTypeName("income")
 
-@JsonTypeName("income")
+import java.time.LocalDate;
 
 public class Income extends Transaction {
     private String depositTo;
 
     public Income() {
-        super();
+
     }
 
-    public Income(double amount, String date, boolean isRegular, String category, String depositTo) {
+    public Income(double amount, LocalDate date, boolean isRegular, String category, String depositTo) {
         super(amount, date, isRegular, category);
         this.depositTo = depositTo;
     }

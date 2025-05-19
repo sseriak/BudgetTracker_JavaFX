@@ -5,15 +5,16 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<StackPane fx:id="mainContainer" alignment="CENTER" prefHeight="480.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.budgettracker.MainSceneController">
+<StackPane fx:id="mainContainer" alignment="CENTER" prefHeight="480.0" prefWidth="640.0" stylesheets="@css/main-scene.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.budgettracker.MainSceneController">
     <padding>
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
     </padding>
 
     <Button onAction="#goToSetupScene" text="Setup" />
+   <Button onAction="#goToInfoScene" mnemonicParsing="false" text="Info" StackPane.alignment="TOP_CENTER" />
    <HBox alignment="BOTTOM_CENTER" maxHeight="50.0" prefWidth="200.0" StackPane.alignment="BOTTOM_CENTER">
       <children>
-         <Button fx:id="addIncomeButton" mnemonicParsing="false" opacity="0.7" text="+" textFill="#00ae09">
+         <Button fx:id="addIncomeButton" mnemonicParsing="false" styleClass="button--pale" text="+">
             <font>
                <Font size="25.0" />
             </font>
@@ -21,7 +22,7 @@
                <Insets right="500.0" />
             </HBox.margin>
          </Button>
-         <Button fx:id="addExpenseButton" mnemonicParsing="false" opacity="0.7" text="-" textFill="RED">
+         <Button fx:id="addExpenseButton" mnemonicParsing="false" styleClass="button--bright" text="-">
             <font>
                <Font size="25.0" />
             </font>

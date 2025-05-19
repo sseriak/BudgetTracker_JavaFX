@@ -1,34 +1,22 @@
 package org.example.budgettracker;
 
+import java.time.LocalDate;
 import java.util.UUID;
-
-import com.fasterxml.jackson.annotation.JsonTypeInfo;
-import com.fasterxml.jackson.annotation.JsonSubTypes;
-
-@JsonTypeInfo(
-        use = JsonTypeInfo.Id.NAME,
-        include = JsonTypeInfo.As.PROPERTY,
-        property = "type"
-)
-@JsonSubTypes({
-        @JsonSubTypes.Type(value = Income.class, name = "income"),
-        @JsonSubTypes.Type(value = Expense.class, name = "expense")
-})
 
 public abstract class Transaction {
     private String id;
     private double amount;
-    private String date;
-    private boolean isRegular;
+    private LocalDate date;
+    private boolean regular;
     private String category;
 
     public Transaction() {}
 
-    public Transaction(double amount, String date, boolean isRegular, String category) {
-
+    public Transaction(double amount, LocalDate date, boolean regular, String category) {
+        this.id = UUID.randomUUID().toString();
         this.amount = amount;
         this.date = date;
-        this.isRegular = isRegular;
+        this.regular = regular;
         this.category = category;
     }
 
@@ -44,20 +32,20 @@ public abstract class Transaction {
         this.amount = amount;
     }
 
-    public String getDate() {
+    public LocalDate getDate() {
         return date;
     }
 
-    public void setDate(String date) {
+    public void setDate(LocalDate date) {
         this.date = date;
     }
 
     public boolean isRegular() {
-        return isRegular;
+        return regular;
     }
 
     public void setRegular(boolean regular) {
-        isRegular = regular;
+        this.regular = regular;
     }
 
     public String getCategory() {

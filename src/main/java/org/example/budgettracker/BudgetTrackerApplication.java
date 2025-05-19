@@ -4,6 +4,7 @@ import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
+import javafx.scene.paint.Color;
 import javafx.stage.Stage;
 
 import java.io.IOException;
@@ -36,11 +37,15 @@ public class BudgetTrackerApplication extends Application {
         // create scene with initial (default) view:
         Scene scene = new Scene(viewFromModel(model.getCurrentView()), 640, 480);
 
+
         // change view when model property changes:
         model.currentViewProperty().addListener((_, _, newView) -> {
             if (newView == Model.View.SETUP) {
                 setupSceneController.renderAccountsList();
                 setupSceneController.renderExpenseCategoriesList();
+            }
+            if (newView == Model.View.INFO) {
+                infoSceneController.renderTable();
             }
             scene.setRoot(viewFromModel(newView));
         });

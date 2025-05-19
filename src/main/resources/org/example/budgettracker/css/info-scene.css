@@ -1,0 +1,193 @@
+.root {
+    -fx-font-family: "Montserrat";
+    -fx-background-color: #ECECEC;
+}
+
+.button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2E5F85;
+    -fx-border-radius: 20px;
+    -fx-border-width: 1px;
+    -fx-border-color: #2E5F85;
+    -fx-border-background: none;
+    -fx-font-size: 12px;
+    -fx-padding: 5px;
+    -fx-cursor: hand;
+    -fx-pref-width: 60px;
+    -fx-pref-height: 40px;
+}
+
+.button:hover {
+    -fx-background-color: #90CCF4;
+    -fx-background-radius: 20px;
+    -fx-text-fill: #2E5F85;
+}
+
+.is-active {
+    -fx-background-color: #75B4E0;
+    -fx-text-fill: #2E5F85;
+    -fx-border-width: 2px;
+    -fx-background-radius: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 2);
+}
+
+.button--bright {
+    -fx-text-fill: #802BB1;
+}
+
+.button--pale {
+    -fx-text-fill: #564F6F;
+}
+
+/* DatePicker design */
+.date-picker {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2E5F85;
+    -fx-border-color: transparent;
+    -fx-border-bottom-color: #2E5F85;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 5;
+    -fx-font-size: 12px;
+    /* -fx-padding: 5px; */
+}
+
+/* Текстовое поле внутри DatePicker */
+.date-picker .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2E5F85;
+    -fx-border-color: transparent transparent #2E5F85 transparent; /* Только низ */
+    -fx-border-width: 0 0 1 0; /* Толщина только снизу */
+    -fx-border-radius: 20px;
+    -fx-background-radius: 5;
+}
+
+.date-picker .text-field:hover {
+    -fx-background-color: #F3D250;
+    -fx-background-radius: 20px;
+}
+
+/* Кнопка со стрелкой */
+.date-picker .arrow-button {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 0 5 5 0;
+    -fx-border-color: #2E5F85;
+}
+
+.date-picker .arrow-button:hover {
+    -fx-background-color: #90CCF4;
+        -fx-background-radius: 20px;
+}
+
+.date-picker .arrow-button .arrow {
+    -fx-background-color: #2E5F85;
+}
+
+/* Календарь-попап */
+.date-picker-popup {
+    -fx-background-color: transparent;
+    -fx-border-color: #2E5F85;
+    -fx-border-radius: 5;
+}
+
+/* Ячейки с датами */
+.date-picker-popup .calendar-grid .day-cell {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-alignment: center;
+}
+
+.date-picker-popup .calendar-grid .day-cell:hover {
+    -fx-background-color: #666;
+}
+
+.date-picker-popup .calendar-grid .day-cell:selected {
+    -fx-background-color: #0080ff;
+    -fx-text-fill: white;
+}
+
+/* Навигационные кнопки (месяц/год) */
+.date-picker-popup .month-year-pane {
+    -fx-background-color: #333;
+    -fx-text-fill: white;
+}
+
+.date-picker-popup .spinner .button {
+    -fx-background-color: #555;
+    -fx-text-fill: white;
+}
+
+
+/* TABLE */
+.table-header {
+    -fx-border-color: transparent transparent #2E5F85 transparent; /* Только низ */
+    -fx-border-width: 0 0 2 0; /* Толщина только снизу */
+}
+
+.expense-row .label {
+    -fx-text-fill: #F45C5C;
+    -fx-background-color: #FDEDED;
+}
+
+
+
+
+.income-row .label {
+    -fx-text-fill: #2F855A;
+    -fx-background-color: #D9EFE1;
+}
+
+.table-header .label {
+    -fx-text-fill: #2E5F85;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .content {
+    -fx-background-color: transparent;
+}
+
+.table-container {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar {
+    -fx-background-color: transparent; /* фон скроллбара */
+}
+
+.scroll-bar:vertical {
+    -fx-pref-width: 8px; /* ширина вертикальной полосы */
+}
+
+.scroll-bar:horizontal {
+    -fx-pref-height: 8px; /* высота горизонтальной полосы */
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #2E5F85; /* сам ползунок */
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #90CCF4;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent; /* фон "дорожки" */
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}

@@ -1,65 +1,128 @@
 package org.example.budgettracker;
 
 import java.io.*;
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.stream.Collectors;
 
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.fasterxml.jackson.databind.ObjectWriter;
 import com.fasterxml.jackson.core.type.TypeReference;
+import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
 
 public class DataManager {
-
-    private final String TRANSACTIONS_FILE_NAME = "src/data/transactions.json";
+    private final String INCOMES_FILE_NAME = "src/data/incomes.json";
+    private final String EXPENSES_FILE_NAME = "src/data/expenses.json";
     private final String ACCOUNTS_FILE_NAME = "src/data/accounts.json";
     private final String CATEGORIES_FILE_NAME = "src/data/categories.json";
 
-    private final ObjectMapper objectMapper = new ObjectMapper();
+    private final ObjectMapper objectMapper;
 
-    private final ArrayList<Transaction> transactions;
+    private ArrayList<Transaction> transactions;
+    private ArrayList<Income> incomes;
+    private ArrayList<Expense> expenses;
     private final ArrayList<Account> accounts;
     private final ArrayList<ExpenseCategory> expenseCategories;
 
     public DataManager() {
+        objectMapper = new ObjectMapper();
+        objectMapper.registerModule(new JavaTimeModule());
+
         transactions = loadTransactions();
         accounts = loadAccounts();
         expenseCategories = loadExpenseCategories();
     }
 
-    // --------- TRANSACTIONS ------------------------------------------
+    // --------- INCOMES ------------------------------------------
 
-    public void addTransaction(Transaction transaction) {
-        transactions.add(transaction);
-        saveTransactions();
+    public void addIncome(Income income) {
+        incomes.add(income);
+        saveIncomes();
+        transactions.add(income);
+//        transactions = loadTransactions();
     }
 
-    public void deleteTransaction(String id) {
+    public void deleteIncome(String id) {
+        incomes.removeIf(income -> income.getId().equals(id));
+        saveIncomes();
         transactions.removeIf(transaction -> transaction.getId().equals(id));
-        saveTransactions();
+//        transactions = loadTransactions();
     }
+
+    public ArrayList<Income> getIncomes() {
+        return incomes;
+    }
+
+    public void saveIncomes() {
+        try (Writer writer = new FileWriter(INCOMES_FILE_NAME)) {
+            objectMapper.writerWithDefaultPrettyPrinter().writeValue(writer, incomes);
+            System.out.println("Incomes have been saved");
+        } catch (IOException e) {
+            System.err.println("Incomes saving error: " + e.getMessage());
+        }
+    }
+
+    public ArrayList<Income> loadIncomes() {
+        try (Reader reader = new FileReader(INCOMES_FILE_NAME)) {
+            return objectMapper.readValue(reader, new TypeReference<>() {});
+        } catch (IOException e) {
+//            e.printStackTrace();
+            System.err.println("File not found or corrupted. Create a new list");
+            return new ArrayList<>();
+        }
+    }
+
+    // --------- EXPENSES ------------------------------------------
+
+    public void addExpense(Expense expense) {
+        expenses.add(expense);
+        saveExpenses();
+        transactions.add(expense);
+//        transactions = loadTransactions();
+    }
+
+    public void deleteExpense(String id) {
+        expenses.removeIf(expense -> expense.getId().equals(id));
+        saveExpenses();
+        transactions.removeIf(transaction -> transaction.getId().equals(id));
+//        transactions = loadTransactions();
+    }
+
+    public ArrayList<Expense> getExpenses() {
+        return expenses;
+    }
+
+    public void saveExpenses() {
+        try (Writer writer = new FileWriter(EXPENSES_FILE_NAME)) {
+            objectMapper.writerWithDefaultPrettyPrinter().writeValue(writer, expenses);
+            System.out.println("Expenses have been saved");
+        } catch (IOException e) {
+            System.err.println("Expenses saving error: " + e.getMessage());
+        }
+    }
+
+    public ArrayList<Expense> loadExpenses() {
+        try (Reader reader = new FileReader(EXPENSES_FILE_NAME)) {
+            return objectMapper.readValue(reader, new TypeReference<>() {});
+        } catch (IOException e) {
+            e.printStackTrace();
+            System.err.println("File not found or corrupted. Create a new list");
+            return new ArrayList<>();
+        }
+    }
+
+    // --------- TRANSACTIONS ------------------------------------------
 
     public ArrayList<Transaction> getTransactions() {
         return transactions;
     }
 
-    public void saveTransactions() {
-        try (Writer writer = new FileWriter(TRANSACTIONS_FILE_NAME)) {
-            ObjectWriter transactionWriter = objectMapper.writerWithDefaultPrettyPrinter();
-            transactionWriter.writeValue(writer, transactions);
-            System.out.println("Transactions have been saved");
-        } catch (IOException e) {
-            System.err.println("Transactions saving error: " + e.getMessage());
-        }
-    }
-
     public ArrayList<Transaction> loadTransactions() {
-        try (Reader reader = new FileReader(TRANSACTIONS_FILE_NAME)) {
-            return objectMapper.readValue(reader, new TypeReference<>() {});
-        } catch (IOException e) {
-            System.err.println("File not found or corrupted. Create a new list");
-            return new ArrayList<>();
-        }
+        incomes = loadIncomes();
+        expenses = loadExpenses();
+        ArrayList<Transaction> allTransactions = new ArrayList<>(incomes);
+        allTransactions.addAll(expenses);
+        return allTransactions;
     }
 
     // --------- ACCOUNTS ------------------------------------------

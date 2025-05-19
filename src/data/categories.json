@@ -1,10 +1,7 @@
 [ {
-  "id" : "d9f8c118-43a3-4e21-88c9-36e4ebbbb3b6",
-  "name" : "Food"
-}, {
-  "id" : "14a60d6f-e79c-4cf7-ba14-529c9431cd87",
+  "id" : "dd46b9b4-8a90-442b-9746-e34cd2d26fcb",
   "name" : "Health"
 }, {
-  "id" : "ff118534-0e48-4e1a-ae15-03336770a656",
-  "name" : "Clothes"
+  "id" : "920f5f8b-37c8-4469-884f-a0e1fd55eb7c",
+  "name" : "Food"
 } ]

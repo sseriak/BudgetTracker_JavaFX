@@ -1,0 +1,32 @@
+.root {
+    -fx-font-family: "Nunito";
+    -fx-background-color: #ECECEC;
+}
+
+.button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2E5F85;
+    -fx-border-radius: 20px;
+    -fx-border-color: #2E5F85;
+    -fx-border-background: none;
+    -fx-font-size: 12px;
+    -fx-padding: 5px;
+    -fx-cursor: hand;
+    -fx-pref-width: 50px;
+}
+
+.button--bright {
+    -fx-text-fill: #802BB1;
+}
+
+.button--pale {
+    -fx-text-fill: #564F6F;
+}
+
+.custom-input {
+    -fx-border: none;
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 1px 1px;
+    -fx-border-color: transparent transparent black transparent;
+    -fx-font-size: 11px;
+}
