@@ -1,43 +1,29 @@
 [ {
-  "id" : "29a58311-af91-4295-af96-f97c05e4237b",
-  "amount" : 100.0,
-  "date" : [ 2025, 5, 15 ],
+  "id" : "9af0191a-473b-4264-aa63-73edcc624299",
+  "amount" : -20.0,
+  "date" : [ 2025, 5, 1 ],
   "regular" : true,
   "category" : "Food",
   "chargedFrom" : "Cash"
 }, {
-  "id" : "55ee60e4-7aa2-4d02-b3db-318add8bb8e4",
-  "amount" : 40.0,
-  "date" : [ 2025, 4, 1 ],
+  "id" : "63ca8e8e-c98f-477f-adab-50ef318e2d74",
+  "amount" : -23.0,
+  "date" : [ 2025, 5, 3 ],
   "regular" : true,
   "category" : "Food",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "3f15783a-2cd4-4bdb-a703-283574b3e925",
+  "amount" : -15.0,
+  "date" : [ 2025, 5, 10 ],
+  "regular" : true,
+  "category" : "Clothes",
   "chargedFrom" : "Cash"
 }, {
-  "id" : "5e0ca8ff-f776-4a28-a8ce-73c7d14d0599",
-  "amount" : 10.0,
-  "date" : [ 2025, 4, 29 ],
+  "id" : "07524627-df1e-4e27-8e8e-fd1d2da42302",
+  "amount" : -6.99,
+  "date" : [ 2025, 5, 1 ],
   "regular" : true,
-  "category" : "Health",
-  "chargedFrom" : "Cash"
-}, {
-  "id" : "376737c1-e542-4569-864b-3da17c24b8e9",
-  "amount" : 23.0,
-  "date" : [ 2025, 5, 13 ],
-  "regular" : true,
-  "category" : "Health",
-  "chargedFrom" : "Cash"
-}, {
-  "id" : "979eb845-4655-4ebb-8c40-2f5d6140fa0a",
-  "amount" : 12.0,
-  "date" : [ 2025, 5, 2 ],
-  "regular" : true,
-  "category" : "Health",
-  "chargedFrom" : "Cash"
-}, {
-  "id" : "f336d691-99d9-4e8b-b19e-e409d37c2f2f",
-  "amount" : 12.0,
-  "date" : [ 2025, 5, 12 ],
-  "regular" : true,
-  "category" : "Food",
-  "chargedFrom" : "Cash"
+  "category" : "Subscription",
+  "chargedFrom" : "Revolut"
 } ]

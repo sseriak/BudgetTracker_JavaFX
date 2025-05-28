@@ -4,23 +4,23 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<VBox alignment="TOP_CENTER" prefHeight="400.0" prefWidth="600.0" stylesheets="@css/info-scene.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.budgettracker.InfoSceneController">
+<VBox alignment="TOP_CENTER" prefHeight="400.0" prefWidth="720.0" stylesheets="@css/info-scene.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.budgettracker.InfoSceneController">
    <children>
       <HBox prefHeight="50.0" prefWidth="200.0">
          <children>
-            <HBox alignment="CENTER_LEFT" prefHeight="100.0">
+            <HBox alignment="CENTER_LEFT" minWidth="220.0" styleClass="expense-button-container">
                <children>
-                  <Button fx:id="incomesButton" mnemonicParsing="false" onAction="#showIncomes" text="Incomes">
+                  <Button fx:id="incomesButton" mnemonicParsing="false" onAction="#showIncomes" styleClass="button-transaction" text="Incomes">
                      <HBox.margin>
                         <Insets right="5.0" />
                      </HBox.margin>
                   </Button>
-                  <Button fx:id="expensesButton" mnemonicParsing="false" onAction="#showExpenses" text="Expenses">
+                  <Button fx:id="expensesButton" mnemonicParsing="false" onAction="#showExpenses" styleClass="button-transaction" text="Expenses">
                      <HBox.margin>
                         <Insets right="5.0" />
                      </HBox.margin>
                   </Button>
-                  <Button fx:id="allButton" mnemonicParsing="false" onAction="#showAllTransactions" styleClass="is-active" text="All" />
+                  <Button fx:id="allButton" mnemonicParsing="false" onAction="#showAllTransactions" styleClass="button-transaction, is-active" text="All" />
                </children>
                <HBox.margin>
                   <Insets />
@@ -29,7 +29,7 @@
                   <Insets right="20.0" />
                </padding>
             </HBox>
-            <HBox alignment="CENTER_LEFT" prefHeight="100.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="100.0" styleClass="date-button-container">
                <children>
                   <Button fx:id="weekButton" mnemonicParsing="false" onAction="#onWeekClick" text="Week">
                      <HBox.margin>
@@ -41,21 +41,27 @@
                         <Insets right="5.0" />
                      </HBox.margin>
                   </Button>
-                  <Button fx:id="monthButton" styleClass="is-active" mnemonicParsing="false" onAction="#onMonthClick" text="Month">
+                  <Button fx:id="monthButton" mnemonicParsing="false" onAction="#onMonthClick" styleClass="is-active" text="Month">
                      <HBox.margin>
-                        <Insets right="20.0" />
+                        <Insets right="10.0" />
                      </HBox.margin>
                   </Button>
                   <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
                      <children>
-                        <VBox prefHeight="200.0" prefWidth="100.0">
+                        <VBox prefHeight="200.0" prefWidth="135.0">
                            <children>
                               <DatePicker fx:id="fromDatePicker" promptText="from" />
                               <DatePicker fx:id="toDatePicker" promptText="to" />
                            </children>
+                           <HBox.margin>
+                              <Insets right="20.0" />
+                           </HBox.margin>
                         </VBox>
-                        <Button fx:id="pickDateButton" mnemonicParsing="false" onAction="#onPickDateClick" text="Pick" />
+                        <Button fx:id="pickDateButton" mnemonicParsing="false" onAction="#onPickDateClick" styleClass="button-pick" text="Pick" />
                      </children>
+                     <HBox.margin>
+                        <Insets left="20.0" />
+                     </HBox.margin>
                   </HBox>
                </children>
                <padding>
@@ -64,20 +70,46 @@
             </HBox>
          </children>
          <VBox.margin>
-            <Insets bottom="20.0" />
+            <Insets bottom="15.0" left="20.0" />
          </VBox.margin>
       </HBox>
-      <ScrollPane hbarPolicy="NEVER" prefHeight="330.0" styleClass="table-container">
+      <HBox prefHeight="25.0" prefWidth="200.0" styleClass="table-header">
+         <children>
+            <Label minHeight="25.0" prefWidth="100.0" text="Date" />
+            <Label minHeight="25.0" prefWidth="100.0" text="Amount" />
+            <Label minHeight="25.0" prefWidth="150.0" text="Category" />
+            <Label minHeight="25.0" text="From / To" />
+         </children>
+         <VBox.margin>
+            <Insets left="20.0" />
+         </VBox.margin>
+      </HBox>
+      <ScrollPane hbarPolicy="NEVER" prefHeight="300.0" styleClass="table-container">
          <content>
             <VBox fx:id="tableContainer" prefHeight="200.0" prefWidth="690.0" styleClass="table-container">
                <padding>
                   <Insets right="10.0" />
                </padding></VBox>
          </content>
+         <VBox.margin>
+            <Insets />
+         </VBox.margin>
+         <padding>
+            <Insets bottom="5.0" top="5.0" />
+         </padding>
       </ScrollPane>
+      <HBox prefWidth="200.0" styleClass="table-footer">
+         <children>
+            <Label minHeight="25.0" prefHeight="25.0" prefWidth="100.0" text="Total" />
+            <Label fx:id="balanceLabel" minHeight="25.0" prefHeight="25.0" text="0" />
+         </children>
+         <VBox.margin>
+            <Insets bottom="5.0" left="20.0" />
+         </VBox.margin>
+      </HBox>
       <Button mnemonicParsing="false" onAction="#goToMainScene" text="To main" />
    </children>
    <padding>
-      <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+      <Insets bottom="10.0" left="10.0" right="30.0" top="10.0" />
    </padding>
 </VBox>

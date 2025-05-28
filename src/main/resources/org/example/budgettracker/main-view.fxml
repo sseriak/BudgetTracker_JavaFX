@@ -5,28 +5,99 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<StackPane fx:id="mainContainer" alignment="CENTER" prefHeight="480.0" prefWidth="640.0" stylesheets="@css/main-scene.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.budgettracker.MainSceneController">
+<StackPane fx:id="mainContainer" alignment="CENTER" prefHeight="480.0" prefWidth="720.0" stylesheets="@css/main-scene.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.budgettracker.MainSceneController">
     <padding>
-        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+        <Insets bottom="10.0" left="20.0" right="20.0" top="10.0" />
     </padding>
-
-    <Button onAction="#goToSetupScene" text="Setup" />
-   <Button onAction="#goToInfoScene" mnemonicParsing="false" text="Info" StackPane.alignment="TOP_CENTER" />
-   <HBox alignment="BOTTOM_CENTER" maxHeight="50.0" prefWidth="200.0" StackPane.alignment="BOTTOM_CENTER">
+   <VBox prefHeight="200.0" prefWidth="100.0">
       <children>
-         <Button fx:id="addIncomeButton" mnemonicParsing="false" styleClass="button--pale" text="+">
-            <font>
-               <Font size="25.0" />
-            </font>
-            <HBox.margin>
-               <Insets right="500.0" />
-            </HBox.margin>
-         </Button>
-         <Button fx:id="addExpenseButton" mnemonicParsing="false" styleClass="button--bright" text="-">
-            <font>
-               <Font size="25.0" />
-            </font>
-         </Button>
+         <HBox alignment="CENTER_LEFT" prefWidth="200.0">
+            <children>
+               <HBox alignment="CENTER_LEFT" prefWidth="600.0">
+                  <children>
+                     <Button fx:id="weekButton" mnemonicParsing="false" onAction="#onWeekClick" text="Week">
+                        <HBox.margin>
+                           <Insets right="10.0" />
+                        </HBox.margin>
+                     </Button>
+                     <Button fx:id="monthButton" mnemonicParsing="false" onAction="#onMonthClick" styleClass="is-active" text="Month">
+                        <HBox.margin>
+                           <Insets right="20.0" />
+                        </HBox.margin>
+                     </Button>
+                     <HBox alignment="CENTER_LEFT" prefWidth="200.0">
+                        <children>
+                           <VBox prefWidth="100.0">
+                              <children>
+                                 <DatePicker fx:id="fromDatePicker" minWidth="140.0" prefWidth="150.0" promptText="from" />
+                                 <DatePicker fx:id="toDatePicker" minWidth="140.0" prefWidth="150.0" promptText="to" />
+                              </children>
+                              <HBox.margin>
+                                 <Insets right="10.0" />
+                              </HBox.margin>
+                           </VBox>
+                           <Button fx:id="pickDateButton" mnemonicParsing="false" onAction="#onPickDateClick" styleClass="button-pick" text="Pick" />
+                        </children>
+                     </HBox>
+                  </children>
+                  <HBox.margin>
+                     <Insets />
+                  </HBox.margin>
+               </HBox>
+               <HBox alignment="CENTER_LEFT" prefWidth="200.0">
+                  <children>
+                     <Button mnemonicParsing="false" onAction="#goToInfoScene" styleClass="button-yellow" text="Info">
+                        <HBox.margin>
+                           <Insets right="20.0" />
+                        </HBox.margin>
+                     </Button>
+                  
+                      <Button onAction="#goToSetupScene" styleClass="button-yellow" text="Setup" />
+                  </children>
+               </HBox>
+            </children>
+            <VBox.margin>
+               <Insets bottom="10.0" />
+            </VBox.margin>
+         </HBox>
+         <HBox prefHeight="320.0" prefWidth="200.0">
+            <children>
+               <StackPane fx:id="chartContainer" minHeight="300.0" minWidth="300.0" prefHeight="300.0" prefWidth="450.0">
+                  <HBox.margin>
+                     <Insets right="10.0" />
+                  </HBox.margin></StackPane>
+               <VBox fx:id="accountContainer" prefHeight="200.0" prefWidth="220.0">
+                  <HBox.margin>
+                     <Insets top="20.0" />
+                  </HBox.margin></VBox>
+            </children>
+            <VBox.margin>
+               <Insets bottom="20.0" />
+            </VBox.margin>
+         </HBox>
+         <HBox alignment="BOTTOM_CENTER" maxHeight="50.0" prefWidth="200.0">
+            <children>
+               <Button fx:id="addExpenseButton" mnemonicParsing="false" styleClass="button-transaction, minus" text="-">
+                  <font>
+                     <Font size="25.0" />
+                  </font>
+                  <HBox.margin>
+                     <Insets right="580.0" />
+                  </HBox.margin>
+               </Button>
+               <Button fx:id="addIncomeButton" mnemonicParsing="false" styleClass="button-transaction, plus" text="+">
+                  <font>
+                     <Font size="25.0" />
+                  </font>
+                  <HBox.margin>
+                     <Insets />
+                  </HBox.margin>
+               </Button>
+            </children>
+            <VBox.margin>
+               <Insets />
+            </VBox.margin>
+         </HBox>
       </children>
-   </HBox>
+   </VBox>
 </StackPane>

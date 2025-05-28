@@ -1,36 +1,15 @@
 [ {
-  "id" : "9bcb6ee0-b049-4faa-bc63-95d57fc8bc43",
-  "amount" : 200.0,
-  "date" : [ 2025, 5, 16 ],
+  "id" : "27b0ca58-471c-4da3-8674-95d3e3252ce6",
+  "amount" : 100.0,
+  "date" : [ 2025, 5, 1 ],
   "regular" : false,
-  "category" : "Salary",
-  "depositTo" : "Cash"
-}, {
-  "id" : "2de699d0-ce2c-47f3-873c-4927699b2b2e",
-  "amount" : 50.0,
-  "date" : [ 2025, 5, 15 ],
-  "regular" : false,
-  "category" : "Salary",
-  "depositTo" : "Cash"
-}, {
-  "id" : "8e4858e1-3dfd-437c-bab0-a1a8ac8dbf92",
-  "amount" : 10.0,
-  "date" : [ 2025, 3, 12 ],
-  "regular" : false,
-  "category" : "Salary",
-  "depositTo" : "Cash"
-}, {
-  "id" : "8b4319c1-324e-4ee2-b398-1cf8ad7aebc1",
-  "amount" : 20.0,
-  "date" : [ 2025, 4, 1 ],
-  "regular" : false,
-  "category" : "Salary",
-  "depositTo" : "Cash"
-}, {
-  "id" : "76d8ed26-54cd-4e15-a5d0-050e3023971e",
-  "amount" : 234.0,
-  "date" : [ 2025, 5, 16 ],
-  "regular" : false,
-  "category" : "Salary",
+  "category" : "Deposit",
   "depositTo" : "Revolut"
+}, {
+  "id" : "82bcd86b-86d5-4368-a140-abe3685c518a",
+  "amount" : 1000.0,
+  "date" : [ 2025, 5, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
 } ]

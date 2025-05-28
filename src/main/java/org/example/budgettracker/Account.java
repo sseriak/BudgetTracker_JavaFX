@@ -1,8 +1,10 @@
 package org.example.budgettracker;
 
+import org.jetbrains.annotations.NotNull;
+
 import java.util.UUID;
 
-public class Account {
+public class Account implements Comparable<Account> {
     private String id;
     private String name;
     private double currentAmount;
@@ -43,5 +45,10 @@ public class Account {
 
     public void add(double quantity) {
         currentAmount += quantity;
+    }
+
+    @Override
+    public int compareTo(@NotNull Account o) {
+        return this.name.compareTo(o.name);
     }
 }

@@ -1,8 +1,10 @@
 package org.example.budgettracker;
 
+import org.jetbrains.annotations.NotNull;
+
 import java.util.UUID;
 
-public class ExpenseCategory {
+public class ExpenseCategory implements Comparable<ExpenseCategory>  {
     private String id;
     private String name;
 
@@ -25,5 +27,10 @@ public class ExpenseCategory {
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    @Override
+    public int compareTo(@NotNull ExpenseCategory o) {
+        return this.name.compareTo(o.name);
     }
 }

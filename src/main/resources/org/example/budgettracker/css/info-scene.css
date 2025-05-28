@@ -1,6 +1,7 @@
 .root {
     -fx-font-family: "Montserrat";
     -fx-background-color: #ECECEC;
+    -fx-background-color: #F8F9FA;
 }
 
 .button {
@@ -17,6 +18,25 @@
     -fx-pref-height: 40px;
 }
 
+.button-transaction {
+    -fx-pref-width: 75px;
+}
+
+.button-pick {
+    -fx-pref-width: 41px;
+    -fx-border-radius: 40px;
+}
+
+.expense-button-container {
+    -fx-border-color: transparent #2E5F85 transparent transparent; /* Только низ */
+    -fx-border-width: 0 1 0 0; /* Толщина только снизу */
+}
+
+.date-button-container {
+    -fx-border-color: transparent transparent transparent #2E5F85; /* Только низ */
+    -fx-border-width: 0 0 0 1; /* Толщина только снизу */
+}
+
 .button:hover {
     -fx-background-color: #90CCF4;
     -fx-background-radius: 20px;
@@ -29,14 +49,6 @@
     -fx-border-width: 2px;
     -fx-background-radius: 25px;
     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 2);
-}
-
-.button--bright {
-    -fx-text-fill: #802BB1;
-}
-
-.button--pale {
-    -fx-text-fill: #564F6F;
 }
 
 /* DatePicker design */
@@ -63,6 +75,7 @@
 
 .date-picker .text-field:hover {
     -fx-background-color: #F3D250;
+    -fx-background-color: #F9EFAF;
     -fx-background-radius: 20px;
 }
 
@@ -77,7 +90,8 @@
 
 .date-picker .arrow-button:hover {
     -fx-background-color: #90CCF4;
-        -fx-background-radius: 20px;
+    -fx-background-color: #F9EFAF;
+    -fx-background-radius: 20px;
 }
 
 .date-picker .arrow-button .arrow {
@@ -86,37 +100,57 @@
 
 /* Календарь-попап */
 .date-picker-popup {
-    -fx-background-color: transparent;
-    -fx-border-color: #2E5F85;
-    -fx-border-radius: 5;
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+    -fx-border-radius: 40px;
+    -fx-border-radius: 0;
 }
 
 /* Ячейки с датами */
 .date-picker-popup .calendar-grid .day-cell {
-    -fx-background-color: #3a3a3a;
-    -fx-text-fill: white;
+    -fx-background-color: white;
+    -fx-text-fill: #2E5F85;
     -fx-border-color: transparent;
     -fx-alignment: center;
 }
 
 .date-picker-popup .calendar-grid .day-cell:hover {
-    -fx-background-color: #666;
+    -fx-background-color: #90CCF4;
+    -fx-background-radius: 20px;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 20px;
+    -fx-border-radius: 0px;
+    -fx-border-width: 1px;
+    -fx-border-color: #2E5F85;
 }
 
 .date-picker-popup .calendar-grid .day-cell:selected {
-    -fx-background-color: #0080ff;
+    -fx-background-color: #90CCF4;
     -fx-text-fill: white;
 }
 
 /* Навигационные кнопки (месяц/год) */
 .date-picker-popup .month-year-pane {
-    -fx-background-color: #333;
-    -fx-text-fill: white;
+    -fx-background-color: white;
+    -fx-text-fill: #2E5F85;
 }
 
 .date-picker-popup .spinner .button {
-    -fx-background-color: #555;
-    -fx-text-fill: white;
+    -fx-background-color: #90CCF4;
+    -fx-background-color: transparent;
+    -fx-background-radius: 20px;
+    -fx-text-fill: #90CCF4;
+    -fx-pref-width: 40px;
+    -fx-pref-height: 30px;
+    -fx-border-radius: 20px;
+     -fx-border-width: 0 0 0 0;
+}
+
+.date-picker-popup .spinner .button:hover {
+    -fx-background-color: #90CCF4;
+    -fx-background-radius: 20px;
+    -fx-border-width: 1;
+    -fx-border-color: #2E5F85;
 }
 
 
@@ -126,13 +160,15 @@
     -fx-border-width: 0 0 2 0; /* Толщина только снизу */
 }
 
+.table-footer {
+    -fx-border-color: #2E5F85 transparent transparent transparent; /* Только низ */
+    -fx-border-width: 2 0 0 0; /* Толщина только снизу */
+}
+
 .expense-row .label {
     -fx-text-fill: #F45C5C;
     -fx-background-color: #FDEDED;
 }
-
-
-
 
 .income-row .label {
     -fx-text-fill: #2F855A;
@@ -140,6 +176,12 @@
 }
 
 .table-header .label {
+    -fx-text-fill: #2E5F85;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.table-footer .label {
     -fx-text-fill: #2E5F85;
     -fx-font-size: 13px;
     -fx-font-weight: bold;

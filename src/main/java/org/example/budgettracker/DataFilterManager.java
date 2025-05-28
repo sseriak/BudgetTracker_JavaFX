@@ -43,4 +43,10 @@ public class DataFilterManager {
                 })
                 .collect(Collectors.toCollection(ArrayList::new));
     }
+
+    public double calculateBalance(ArrayList<Transaction> transactions) {
+        return transactions.stream()
+                .mapToDouble(Transaction::getAmount)
+                .sum();
+    }
 }

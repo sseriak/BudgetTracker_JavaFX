@@ -8,19 +8,18 @@ import javafx.scene.control.TextField;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 
-import java.util.ArrayList;
+import java.util.TreeSet;
 
 public class SetupSceneController {
     private Model model;
     private DataManager dataManager;
-    private ArrayList<Account> accounts;
-    private ArrayList<ExpenseCategory> expenseCategories;
+    private TreeSet<Account> accounts;
+    private TreeSet<ExpenseCategory> expenseCategories;
 
     @FXML
     TextField accountNameInput;
     @FXML
     TextField accountAmountInput;
-
     @FXML
     TextField categoryNameInput;
 
@@ -65,7 +64,7 @@ public class SetupSceneController {
     }
 
     public void addNewCategory() {
-        if (categoryNameInput.getText().isBlank() || expenseCategories.stream().anyMatch(category -> category.getName().equals(categoryNameInput.getText()))) return;
+        if (categoryNameInput.getText().isBlank()) return;
 
         dataManager.addExpenseCategory(new ExpenseCategory(categoryNameInput.getText()));
 

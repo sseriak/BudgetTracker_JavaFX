@@ -1,9 +1,17 @@
 [ {
-  "id" : "1016bba1-101f-4696-bb59-a99a26c59e67",
+  "id" : "5a30f806-ba37-44fc-ac93-207f17c68b0a",
   "name" : "Cash",
-  "currentAmount" : 883.0
+  "currentAmount" : 465.0
 }, {
-  "id" : "46d3b2f8-70bd-45a6-be2a-2b55b991c784",
+  "id" : "4adb1136-d5a5-4823-a55a-16377034b5be",
+  "name" : "Forte",
+  "currentAmount" : 200.0
+}, {
+  "id" : "03056971-0cf9-485a-9eb9-5e8c2839c150",
   "name" : "Revolut",
-  "currentAmount" : 634.0
+  "currentAmount" : 970.01
+}, {
+  "id" : "d8ed7d04-c452-41aa-bc2b-8dba50c7f959",
+  "name" : "Sparkasse",
+  "currentAmount" : 2000.0
 } ]

@@ -35,11 +35,15 @@ public class BudgetTrackerApplication extends Application {
         setupSceneController.setModel(model);
 
         // create scene with initial (default) view:
-        Scene scene = new Scene(viewFromModel(model.getCurrentView()), 640, 480);
+        Scene scene = new Scene(viewFromModel(model.getCurrentView()), 720, 480);
 
 
         // change view when model property changes:
         model.currentViewProperty().addListener((_, _, newView) -> {
+            if (newView == Model.View.MAIN) {
+                mainSceneController.renderChart();
+                mainSceneController.renderAccountList();
+            }
             if (newView == Model.View.SETUP) {
                 setupSceneController.renderAccountsList();
                 setupSceneController.renderExpenseCategoriesList();
@@ -53,6 +57,7 @@ public class BudgetTrackerApplication extends Application {
         stage.setResizable(false);
         stage.setTitle("Track your budget");
         stage.setScene(scene);
+        mainSceneController.renderChart();
 
         stage.show();
     }

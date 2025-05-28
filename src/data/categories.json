@@ -1,7 +1,13 @@
 [ {
-  "id" : "dd46b9b4-8a90-442b-9746-e34cd2d26fcb",
+  "id" : "da2d347e-8c9e-4b6d-a352-adff04992b77",
+  "name" : "Clothes"
+}, {
+  "id" : "f3585c6a-fbef-4779-b149-ae230155b52a",
+  "name" : "Food"
+}, {
+  "id" : "507b3168-380b-47a4-ab4e-b2d0f502e1a9",
   "name" : "Health"
 }, {
-  "id" : "920f5f8b-37c8-4469-884f-a0e1fd55eb7c",
-  "name" : "Food"
+  "id" : "4e3a5f79-afa0-4fe2-a611-2d2559b9636c",
+  "name" : "Subscription"
 } ]

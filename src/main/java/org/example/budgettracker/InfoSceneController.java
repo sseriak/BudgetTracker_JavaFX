@@ -40,6 +40,8 @@ public class InfoSceneController {
     DatePicker fromDatePicker;
     @FXML
     DatePicker toDatePicker;
+    @FXML
+    Label balanceLabel;
 
     @FXML
     private void initialize() {
@@ -53,62 +55,43 @@ public class InfoSceneController {
         dataFilterManager = new DataFilterManager(model.getDataManager());
     }
 
-    private HBox createTableRow(LocalDate date, String amount, String category) {
+    private HBox createTableRow(LocalDate date, String amount, String category, String fromTo) {
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd.MM.yyyy");
 
         Label dateLabel = new Label(date.format(formatter));
         dateLabel.setPrefWidth(100);
         Label amountLabel = new Label(amount);
-        amountLabel.setPrefWidth(200);
+        amountLabel.setPrefWidth(100);
         Label categoryLabel = new Label(category);
-        categoryLabel.setPrefWidth(200);
-        HBox tableRow = new HBox(dateLabel, amountLabel, categoryLabel);
+        categoryLabel.setPrefWidth(150);
+        Label fromToLabel = new Label(fromTo);
+        fromToLabel.setPrefWidth(150);
+        HBox tableRow = new HBox(dateLabel, amountLabel, categoryLabel, fromToLabel);
         tableRow.setPadding(new Insets(0,0,0,20));
         tableRow.setPrefHeight(20);
         tableRow.setMinHeight(20);
         return tableRow;
     }
 
-    private HBox createTableHeader() {
-        Label dateLabel = new Label("Date");
-        dateLabel.setPrefWidth(100);
-        Label amountLabel = new Label("Amount");
-        amountLabel.setPrefWidth(200);
-        Label categoryLabel = new Label("Category");
-        categoryLabel.setPrefWidth(200);
-
-        HBox tableHeader = new HBox(dateLabel, amountLabel, categoryLabel);
-        tableHeader.getStyleClass().add("table-header");
-        tableHeader.setPrefHeight(25);
-        tableHeader.setMinHeight(25);
-        tableHeader.setPadding(new Insets(0,0,0,20));
-        return tableHeader;
-    }
-
     public void renderTable() {
         ArrayList<Transaction> transactions = dataFilterManager.getFilteredTransactions();
         tableContainer.getChildren().clear();
-        HBox tableHeader = createTableHeader();
-        tableContainer.getChildren().add(tableHeader);
-        VBox.setMargin(tableHeader, new Insets(0, 0, 10, 0));
-
 
         for (Transaction transaction : transactions) {
-            String transactionAmount;
-            if (transaction instanceof Expense) {
-                transactionAmount = "-" + String.format("%.2f", transaction.getAmount()) + " €";
-            } else {
-                transactionAmount = String.format("%.2f", transaction.getAmount()) + " €";
-            }
+            String transactionAmount = String.format("%.2f", transaction.getAmount()) + " €";
+            HBox tableRow;
 
-            HBox tableRow = createTableRow(transaction.getDate(), transactionAmount, transaction.getCategory());
             if (transaction instanceof Expense) {
+                tableRow = createTableRow(transaction.getDate(), transactionAmount, transaction.getCategory(), ((Expense) transaction).getChargedFrom());
                 tableRow.getStyleClass().add("expense-row");
             } else {
+                tableRow = createTableRow(transaction.getDate(), transactionAmount, transaction.getCategory(), ((Income) transaction).getDepositTo());
                 tableRow.getStyleClass().add("income-row");
             }
             tableContainer.getChildren().add(tableRow);
         }
+
+        balanceLabel.setText(String.valueOf(dataFilterManager.calculateBalance(transactions)));
     }
 
     @FXML

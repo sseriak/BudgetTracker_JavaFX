@@ -3,6 +3,7 @@ package org.example.budgettracker;
 import java.io.*;
 import java.time.LocalDate;
 import java.util.ArrayList;
+import java.util.TreeSet;
 import java.util.stream.Collectors;
 
 
@@ -18,11 +19,11 @@ public class DataManager {
 
     private final ObjectMapper objectMapper;
 
-    private ArrayList<Transaction> transactions;
+    private final ArrayList<Transaction> transactions;
     private ArrayList<Income> incomes;
     private ArrayList<Expense> expenses;
-    private final ArrayList<Account> accounts;
-    private final ArrayList<ExpenseCategory> expenseCategories;
+    private final TreeSet<Account> accounts;
+    private final TreeSet<ExpenseCategory> expenseCategories;
 
     public DataManager() {
         objectMapper = new ObjectMapper();
@@ -137,7 +138,7 @@ public class DataManager {
         saveAccounts();
     }
 
-    public ArrayList<Account> getAccounts() {
+    public TreeSet<Account> getAccounts() {
         return accounts;
     }
 
@@ -150,22 +151,22 @@ public class DataManager {
         }
     }
 
-    public ArrayList<Account> loadAccounts() {
+    public TreeSet<Account> loadAccounts() {
         try (Reader reader = new FileReader(ACCOUNTS_FILE_NAME)) {
-            return objectMapper.readValue(reader, new TypeReference<ArrayList<Account>>() {});
+            return objectMapper.readValue(reader, new TypeReference<TreeSet<Account>>() {});
         } catch (IOException e) {
             System.err.println("File not found or corrupted. Create a new list");
-            return new ArrayList<>();
+            return new TreeSet<>();
         }
     }
 
-    public ArrayList<String> getAccountNames() {
+    public TreeSet<String> getAccountNames() {
         if (accounts != null) {
             return accounts.stream()
                     .map(Account::getName)
-                    .collect(Collectors.toCollection(ArrayList::new));
+                    .collect(Collectors.toCollection(TreeSet::new));
         } else {
-            return new ArrayList<>();
+            return new TreeSet<>();
         }
     }
 
@@ -181,7 +182,7 @@ public class DataManager {
         saveExpenseCategories();
     }
 
-    public ArrayList<ExpenseCategory> getExpenseCategories() {
+    public TreeSet<ExpenseCategory> getExpenseCategories() {
         return expenseCategories;
     }
 
@@ -194,22 +195,22 @@ public class DataManager {
         }
     }
 
-    public ArrayList<ExpenseCategory> loadExpenseCategories() {
+    public TreeSet<ExpenseCategory> loadExpenseCategories() {
         try (Reader reader = new FileReader(CATEGORIES_FILE_NAME)) {
             return objectMapper.readValue(reader, new TypeReference<>() {});
         } catch (IOException e) {
             System.err.println("File not found or corrupted. Create a new list");
-            return new ArrayList<>();
+            return new TreeSet<>();
         }
     }
 
-    public ArrayList<String> getExpenseCategoryNames() {
+    public TreeSet<String> getExpenseCategoryNames() {
         if (expenseCategories != null) {
             return expenseCategories.stream()
                     .map(ExpenseCategory::getName)
-                    .collect(Collectors.toCollection(ArrayList::new));
+                    .collect(Collectors.toCollection(TreeSet::new));
         } else {
-            return new ArrayList<>();
+            return new TreeSet<>();
         }
 
     }
