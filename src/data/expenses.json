@@ -6,13 +6,6 @@
   "category" : "Food",
   "chargedFrom" : "Cash"
 }, {
-  "id" : "63ca8e8e-c98f-477f-adab-50ef318e2d74",
-  "amount" : -23.0,
-  "date" : [ 2025, 5, 3 ],
-  "regular" : true,
-  "category" : "Food",
-  "chargedFrom" : "Revolut"
-}, {
   "id" : "3f15783a-2cd4-4bdb-a703-283574b3e925",
   "amount" : -15.0,
   "date" : [ 2025, 5, 10 ],
@@ -26,4 +19,25 @@
   "regular" : true,
   "category" : "Subscription",
   "chargedFrom" : "Revolut"
+}, {
+  "id" : "a0e35ed8-f434-4f74-80ec-391239a0eced",
+  "amount" : -900.0,
+  "date" : [ 2025, 5, 16 ],
+  "regular" : false,
+  "category" : "Gadgets",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "f3b15a15-c55a-47e9-bbcd-53ef549da30c",
+  "amount" : -14.0,
+  "date" : [ 2025, 5, 30 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "92c94dcc-9943-4ffc-a787-60442574cedf",
+  "amount" : -23.0,
+  "date" : [ 2025, 5, 7 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Sparkasse"
 } ]

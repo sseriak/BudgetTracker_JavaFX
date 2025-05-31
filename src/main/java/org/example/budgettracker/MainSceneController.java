@@ -20,17 +20,23 @@ public class MainSceneController {
     private Model model;
     private DataManager dataManager;
     private DataFilterManager dataFilterManager;
+    private final CustomBarChartRenderer customBarChartRenderer = new CustomBarChartRenderer();
+    private ArrayList<Expense> expenses;
     private TreeSet<String> accountNames;
     private TreeSet<Account> accounts;
     private TreeSet<String> expenseCategoryNames;
     private List<Button> dateButtons;
+    private String currentView;
+    private int currentYear = LocalDate.now().getYear();
 
+    private final VBox yearViewContainer = new VBox();
     private final ChoiceBox<String> depositToChoiceBox = new ChoiceBox<>();
     private final ChoiceBox<String> categoryChoiceBox = new ChoiceBox<>();
     private final ChoiceBox<String> chargedFromChoiceBox = new ChoiceBox<>();
 
     @FXML
     private void initialize() {
+        currentView = "pie_chart_view";
         renderOverlay();
         dateButtons = List.of(weekButton, monthButton);
     }
@@ -39,16 +45,18 @@ public class MainSceneController {
         this.model = model;
         dataManager = model.getDataManager();
         dataFilterManager = new DataFilterManager(model.getDataManager());
+        loadExpenses();
         loadAccounts();
         loadAccountNames();
         loadExpenseCategoryNames();
-        renderAccountList();
     }
 
     @FXML StackPane mainContainer, chartContainer;
+    @FXML HBox viewContainer;
+    @FXML VBox accountContainer;
     @FXML Button addExpenseButton, addIncomeButton, weekButton, monthButton, pickDateButton;
     @FXML DatePicker fromDatePicker, toDatePicker;
-    @FXML VBox accountContainer;
+
 
 
     @FXML
@@ -59,6 +67,8 @@ public class MainSceneController {
     private void goToInfoScene() {
         model.setCurrentView(Model.View.INFO);
     }
+
+    private void loadExpenses() { expenses = dataManager.getExpenses(); }
 
     private void loadAccounts() {
         accounts = dataManager.getAccounts();
@@ -72,12 +82,98 @@ public class MainSceneController {
         expenseCategoryNames = dataManager.getExpenseCategoryNames();
     }
 
-    public void renderChart() {
+    public void renderCurrentView() {
+        if (currentView.equals("pie_chart_view")) {
+            viewContainer.getChildren().clear();
+            viewContainer.getChildren().addAll(chartContainer, accountContainer);
+            renderChart();
+            renderAccountList();
+
+            for (Button btn : dateButtons) {
+                btn.setDisable(false);
+            }
+
+        } else {
+            viewContainer.getChildren().clear();
+            renderYearBarChart();
+            viewContainer.getChildren().add(yearViewContainer);
+
+            for (Button btn : dateButtons) {
+                btn.setDisable(true);
+            }
+        }
+    }
+
+    private void renderChart() {
         dataFilterManager.setTransactionType("expense");
         ArrayList<Transaction> expenses =  dataFilterManager.getFilteredTransactions();
         chartContainer.getChildren().clear();
         chartContainer.getChildren().add(createExpensesChart(expenses));
         chartContainer.setAlignment(Pos.TOP_LEFT);
+    }
+
+    private void renderAccountList() {
+        accountContainer.getChildren().clear();
+        double totalAmount = getTotalAmount(accounts);
+
+        for (Account account : accounts) {
+            HBox row = createAccountRow(account, totalAmount);
+            VBox.setMargin(row, new Insets(0,0,10,0));
+            accountContainer.getChildren().add(row);
+        }
+
+        Label totalLabelName = new Label("Total:");
+        totalLabelName.setMinWidth(85);
+        totalLabelName.getStyleClass().add("total-label-name");
+
+        Label totalLabelAmount = new Label(String.format("%.0f €", totalAmount));
+        totalLabelAmount.setMinWidth(140);
+        totalLabelAmount.getStyleClass().add("total-label-amount");
+
+        HBox totalRow = new HBox(totalLabelName, totalLabelAmount);
+        accountContainer.getChildren().add(totalRow);
+    }
+
+    private void renderYearBarChart() {
+        Button prevYearButton = new Button("<");
+        prevYearButton.getStyleClass().add("prev-year-button");
+        Button nextYearButton = new Button(">");
+        nextYearButton.getStyleClass().add("next-year-button");
+        Label currentYearLabel = new Label(String.valueOf(currentYear));
+        HBox header = new HBox(prevYearButton, currentYearLabel, nextYearButton);
+        HBox.setMargin(prevYearButton, new Insets(0,10,0,0));
+        HBox.setMargin(currentYearLabel, new Insets(0,10,0,0));
+        header.setAlignment(Pos.CENTER);
+        header.setPrefHeight(25);
+        header.getStyleClass().add("year-chart-header");
+        VBox.setMargin(header, new Insets(10,0,20,0));
+        HBox chartContainer = new HBox();
+        chartContainer.setAlignment(Pos.BOTTOM_CENTER);
+        chartContainer.getStyleClass().add("year-chart-container");
+        loadExpenses();
+        Color colorIrregular = Color.ORANGE;
+        Color colorRegular = Color.GREEN;
+        customBarChartRenderer.drawChart(chartContainer, expenses, currentYear, colorIrregular, colorRegular);
+        HBox chartLegend = customBarChartRenderer.drawLegend(colorIrregular, colorRegular);
+        yearViewContainer.getChildren().clear();
+        yearViewContainer.getChildren().addAll(header, chartContainer, chartLegend);
+        VBox.setMargin(chartContainer, new Insets(0,0,15,0));
+        yearViewContainer.setAlignment(Pos.TOP_CENTER);
+
+        prevYearButton.setOnAction(_ -> {
+            if (currentYear < 2000) return;
+            currentYear -= 1;
+            currentYearLabel.setText(String.valueOf(currentYear));
+            customBarChartRenderer.drawChart(chartContainer, expenses, currentYear, colorIrregular, colorRegular);
+            System.out.println(chartContainer.getHeight());
+        });
+
+        nextYearButton.setOnAction(_ -> {
+            if (currentYear == LocalDate.now().getYear()) return;
+            currentYear += 1;
+            currentYearLabel.setText(String.valueOf(currentYear));
+            customBarChartRenderer.drawChart(chartContainer, expenses, currentYear, colorIrregular, colorRegular);
+        });
     }
 
     private HBox createExpensesChart(ArrayList<Transaction> expenses) {
@@ -205,7 +301,7 @@ public class MainSceneController {
         VBox popup = new VBox(topContainer, incomeInputsContainer, expenseInputsContainer);
 
         popup.setMaxHeight(100);
-        popup.setMaxWidth(640);
+        popup.setMaxWidth(660);
         popup.setAlignment(Pos.TOP_CENTER);
         popup.getStyleClass().add("popup-container");
         popup.setVisible(false);
@@ -297,7 +393,6 @@ public class MainSceneController {
                     depositToChoiceBox.getValue()
             ));
 
-            loadAccounts();
             for (Account account : accounts) {
                 if (account.getName().equals(depositToChoiceBox.getValue())) {
                     account.add(Double.parseDouble(incomeAmount.getText()));
@@ -305,6 +400,9 @@ public class MainSceneController {
                     break;
                 }
             }
+
+            loadAccounts();
+            renderAccountList();
 
             incomeAmount.clear();
             datePicker.setValue(null);
@@ -365,7 +463,8 @@ public class MainSceneController {
                     chargedFromChoiceBox.getValue()
             ));
 
-            loadAccounts();
+            renderChart();
+
             for (Account account : accounts) {
                 if (account.getName().equals(chargedFromChoiceBox.getValue())) {
                     account.charge(Double.parseDouble(expenseAmount.getText()));
@@ -373,6 +472,8 @@ public class MainSceneController {
                     break;
                 }
             }
+
+            loadAccounts();
 
             expenseAmount.clear();
             datePicker.setValue(null);
@@ -411,37 +512,6 @@ public class MainSceneController {
         return row;
     }
 
-    public void renderAccountList() {
-        loadAccounts();
-        accountContainer.getChildren().clear();
-//        double maxAmount = getMaxAccountAmount(accounts);
-        double totalAmount = getTotalAmount(accounts);
-
-        for (Account account : accounts) {
-            HBox row = createAccountRow(account, totalAmount);
-            VBox.setMargin(row, new Insets(0,0,10,0));
-            accountContainer.getChildren().add(row);
-        }
-
-        Label totalLabelName = new Label("Total:");
-        totalLabelName.setMinWidth(85);
-        totalLabelName.getStyleClass().add("total-label-name");
-
-        Label totalLabelAmount = new Label(String.format("%.0f €", totalAmount));
-        totalLabelAmount.setMinWidth(140);
-        totalLabelAmount.getStyleClass().add("total-label-amount");
-
-        HBox totalRow = new HBox(totalLabelName, totalLabelAmount);
-        accountContainer.getChildren().add(totalRow);
-    }
-
-    private double getMaxAccountAmount(TreeSet<Account> accounts) {
-        return accounts.stream()
-                .mapToDouble(Account::getCurrentAmount)
-                .max()
-                .orElse(0);
-    }
-
     private double getTotalAmount(TreeSet<Account> accounts) {
         return accounts.stream()
                 .mapToDouble(Account::getCurrentAmount)
@@ -461,6 +531,12 @@ public class MainSceneController {
         choiceBox.getItems().clear();
         choiceBox.getItems().addAll(choices);
         choiceBox.setValue(choices.getFirst());
+    }
+
+    @FXML
+    private void onChangeViewClick() {
+        currentView = currentView.equals("pie_chart_view") ? "bar_chart_view" : "pie_chart_view";
+        renderCurrentView();
     }
 
     @FXML
@@ -490,7 +566,8 @@ public class MainSceneController {
 
         renderChart();
     }
-//
+
+
     private void setActiveButton(Button button, List<Button> buttonList) {
         for (Button btn : buttonList) {
             btn.getStyleClass().remove("is-active");

@@ -77,8 +77,21 @@
     -fx-border-color: #2F855A; */
 }
 
+.change-view-button {
+    -fx-pref-width: 100px;
+    -fx-pref-height: 50px;
+    -fx-border-width: 2px;
+    -fx-font-weight: bold;
+    -fx-border-radius: 40;
+    -fx-background-radius: 40;
+    -fx-alignment: center;
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
 
-
+.change-view-button:hover {
+    -fx-background-radius: 40;
+}
 
 .expense-button-container {
     -fx-border-color: transparent #2E5F85 transparent transparent; /* Только низ */
@@ -94,6 +107,7 @@
 .is-active {
     -fx-background-color: #75B4E0;
     -fx-text-fill: #2E5F85;
+    -fx-font-weight: bold;
     -fx-border-width: 2px;
     -fx-background-radius: 25px;
     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 2);
@@ -206,7 +220,7 @@
     -fx-min-height: 110px;
     -fx-background-color: white;
     -fx-background-radius: 20px;
-    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 2);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 12, 0, 0, 3);
 }
 
 .overlay-top-container {
@@ -299,7 +313,7 @@
     -fx-pref-width: 110px;
     -fx-pref-height: 25px;
     -fx-background-color: transparent;
-    -fx-text-fill: #2E5F85;
+    -fx-text-fill: #556270;
     -fx-border-color: transparent transparent #2E5F85 transparent; /* Только низ */
     -fx-border-width: 0 0 1 0; /* Толщина только снизу */
     -fx-border-radius: 20px;
@@ -308,6 +322,24 @@
 
 .deposit-choice-box .button:hover {
     -fx-background-color: #D6EFFD;
+}
+
+.context-menu {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent;
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+}
+
+.menu-item:hover {
+    -fx-background-color: #556270;
+}
+
+.menu-item:hover .label {
+    -fx-background-color: #556270;
+    -fx-text-fill: #ffffff;
 }
 
 
@@ -413,9 +445,13 @@
    -fx-font-weight: bold;
 }
 
+.chart-name-label, .account-list-header {
+    -fx-text-fill: #556270;
+    -fx-font-size: 13pt;
+}
+
 .chart-container {
     -fx-max-width: 450px;
-
 }
 
 .legend-container {
@@ -433,7 +469,6 @@
 .account-name-label {
     -fx-text-fill: #556270;
     -fx-font-size: 11pt;
-
 }
 
 .account-amount-label {
@@ -463,4 +498,12 @@
     -fx-font-size: 10pt;
     -fx-font-weight: bold;
     -fx-padding: 0 0 0 5
+}
+
+/* YEAR CHART */
+
+.year-chart-container {
+    -fx-min-height: 230px;
+    -fx-max-height: 230px;
+    -fx-min-width: 680px;
 }

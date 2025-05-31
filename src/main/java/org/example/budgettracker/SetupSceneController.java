@@ -2,6 +2,7 @@ package org.example.budgettracker;
 
 import javafx.fxml.FXML;
 import javafx.geometry.Insets;
+import javafx.scene.Node;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
@@ -16,17 +17,8 @@ public class SetupSceneController {
     private TreeSet<Account> accounts;
     private TreeSet<ExpenseCategory> expenseCategories;
 
-    @FXML
-    TextField accountNameInput;
-    @FXML
-    TextField accountAmountInput;
-    @FXML
-    TextField categoryNameInput;
-
-    @FXML
-    VBox accountsContainer;
-    @FXML
-    VBox expenseCategoriesContainer;
+    @FXML TextField accountNameInput, accountAmountInput, categoryNameInput;
+    @FXML VBox accountsContainer, expenseCategoriesContainer;
 
     public void setModel(Model model) {
         this.model = model;
@@ -74,42 +66,145 @@ public class SetupSceneController {
         categoryNameInput.clear();
     }
 
+    private HBox createAccountListRow(Account account) {
+        Label accountName = new Label(account.getName());
+        accountName.getStyleClass().add("account-name-list-label");
+        TextField accountChangeNameInput = new TextField();
+        accountChangeNameInput.getStyleClass().add("account-change-name-input");
+        accountChangeNameInput.setManaged(false);
+        accountChangeNameInput.setVisible(false);
+
+        Label accountAmount = new Label(String.valueOf(account.getCurrentAmount()));
+        accountAmount.getStyleClass().add("account-amount-list-label");
+        TextField accountChangeAmountInput = new TextField();
+        accountChangeAmountInput.getStyleClass().add("account-change-amount-input");
+        accountChangeAmountInput.setManaged(false);
+        accountChangeAmountInput.setVisible(false);
+
+        Button editButton = new Button("⠇");
+        editButton.getStyleClass().add("edit-button");
+
+        Button saveButton = new Button("✓");
+        saveButton.getStyleClass().add("save-button");
+        saveButton.setManaged(false);
+        saveButton.setVisible(false);
+
+        Button deleteButton = new Button("x");
+        deleteButton.getStyleClass().add("delete-button");
+
+        HBox rowContainer = new HBox(accountName, accountChangeNameInput, accountAmount, accountChangeAmountInput, editButton, saveButton, deleteButton);
+        rowContainer.setPrefHeight(20);
+        rowContainer.setMinHeight(20);
+        VBox.setMargin(rowContainer, new Insets(0,0,5,0));
+        HBox.setMargin(accountName, new Insets(0,5,0,0));
+        HBox.setMargin(accountChangeNameInput, new Insets(0,5,0,0));
+        HBox.setMargin(accountAmount, new Insets(0,10,0,0));
+        HBox.setMargin(accountChangeAmountInput, new Insets(0,10,0,0));
+        HBox.setMargin(editButton, new Insets(0,5,0,0));
+        HBox.setMargin(saveButton, new Insets(0,5,0,0));
+
+        editButton.setOnAction(_-> {
+            accountChangeNameInput.setText(account.getName());
+            accountChangeAmountInput.setText(String.valueOf(account.getCurrentAmount()));
+
+            toggleVisibility(accountName, accountChangeNameInput);
+            toggleVisibility(accountAmount, accountChangeAmountInput);
+            toggleVisibility(editButton, saveButton);
+        });
+
+        saveButton.setOnAction(_-> {
+            if (accountChangeNameInput.getText().isBlank() || accountChangeAmountInput.getText().isBlank()) return;
+
+            dataManager.editAccount(account, accountChangeNameInput.getText(), Double.parseDouble(accountChangeAmountInput.getText()));
+
+            toggleVisibility(accountChangeNameInput, accountName);
+            toggleVisibility(accountChangeAmountInput, accountAmount);
+            toggleVisibility(saveButton, editButton);
+
+            renderAccountsList();
+        });
+
+        deleteButton.setOnAction( _ ->  {
+            if (editButton.isVisible()) {
+                dataManager.deleteAccount(account.getId());
+                loadAccounts();
+                renderAccountsList();
+            } else {
+                toggleVisibility(accountChangeNameInput, accountName);
+                toggleVisibility(accountChangeAmountInput, accountAmount);
+                toggleVisibility(saveButton, editButton);
+            }
+        });
+
+        return rowContainer;
+    }
 
     public void renderAccountsList() {
         if (accounts == null) return;
         accountsContainer.getChildren().clear();
 
         for (Account account : accounts) {
-            Label accountName = new Label("* " + account.getName());
-            accountName.setPrefWidth(165);
-            accountName.setPrefHeight(30);
-
-            Label accountAmount = new Label(String.valueOf(account.getCurrentAmount()));
-            accountAmount.setPrefWidth(50);
-            accountAmount.setPrefHeight(30);
-
-            Button editButton = new Button("ed");
-
-            Button deleteButton = new Button("x");
-
-            deleteButton.setOnAction( _ ->  {
-                dataManager.deleteAccount(account.getId());
-                loadAccounts();
-                renderAccountsList();
-            });
-
-            HBox rowContainer = new HBox(accountName);
-
-            rowContainer.getChildren().add(accountAmount);
-            rowContainer.getChildren().add(editButton);
-            rowContainer.getChildren().add(deleteButton);
-
-            HBox.setMargin(accountName, new Insets(0,10,0,0));
-            HBox.setMargin(accountAmount, new Insets(0,10,0,0));
-            HBox.setMargin(editButton, new Insets(0,10,0,0));
-
-            accountsContainer.getChildren().add(rowContainer);
+            accountsContainer.getChildren().add(createAccountListRow(account));
         }
+    }
+
+    private HBox createExpenseCategoryListRow(ExpenseCategory category) {
+        Label categoryName = new Label(category.getName());
+        categoryName.getStyleClass().add("category-name-list-label");
+        TextField categoryNameListInput = new TextField();
+        categoryNameListInput.getStyleClass().add("category-name-list-input");
+        categoryNameListInput.setManaged(false);
+        categoryNameListInput.setVisible(false);
+
+        Button editButton = new Button("⠇");
+        editButton.getStyleClass().add("edit-button");
+
+        Button saveButton = new Button("✓");
+        saveButton.getStyleClass().add("save-button");
+        saveButton.setManaged(false);
+        saveButton.setVisible(false);
+
+        Button deleteButton = new Button("x");
+        deleteButton.getStyleClass().add("delete-button");
+
+        HBox rowContainer = new HBox(categoryName, categoryNameListInput, editButton, saveButton, deleteButton);
+
+        HBox.setMargin(categoryName, new Insets(0,10,0,20));
+        HBox.setMargin(categoryNameListInput, new Insets(0,10,0,20));
+        HBox.setMargin(editButton, new Insets(0,5,0,0));
+        HBox.setMargin(saveButton, new Insets(0,5,0,0));
+
+        editButton.setOnAction(_-> {
+            categoryNameListInput.setText(category.getName());
+
+            toggleVisibility(categoryName, categoryNameListInput);
+            toggleVisibility(editButton, saveButton);
+        });
+
+        saveButton.setOnAction(_-> {
+            if (categoryNameListInput.getText().isBlank()) return;
+
+            dataManager.editExpenseCategory(category, categoryNameListInput.getText());
+
+            toggleVisibility(categoryNameListInput, categoryName);
+            toggleVisibility(saveButton, editButton);
+
+            renderExpenseCategoriesList();
+        });
+
+        deleteButton.setOnAction( _ ->  {
+            if (editButton.isVisible()) {
+                dataManager.deleteExpenseCategory(category.getId());
+                loadExpenseCategories();
+                renderExpenseCategoriesList();
+            } else {
+                toggleVisibility(categoryNameListInput, categoryName);
+                toggleVisibility(saveButton, editButton);
+            }
+
+        });
+
+        return rowContainer;
     }
 
     public void renderExpenseCategoriesList() {
@@ -117,30 +212,15 @@ public class SetupSceneController {
         expenseCategoriesContainer.getChildren().clear();
 
         for (ExpenseCategory category : expenseCategories) {
-            Label categoryName = new Label("* " + category.getName());
-            categoryName.setPrefWidth(190);
-            categoryName.setPrefHeight(30);
-
-            Button editButton = new Button("ed");
-
-            Button deleteButton = new Button("x");
-
-            deleteButton.setOnAction( _ ->  {
-                dataManager.deleteExpenseCategory(category.getId());
-                loadExpenseCategories();
-                renderExpenseCategoriesList();
-            });
-
-            HBox rowContainer = new HBox(categoryName);
-
-            rowContainer.getChildren().add(editButton);
-            rowContainer.getChildren().add(deleteButton);
-
-            HBox.setMargin(categoryName, new Insets(0,10,0,20));
-            HBox.setMargin(editButton, new Insets(0,10,0,0));
-
-            expenseCategoriesContainer.getChildren().add(rowContainer);
+            expenseCategoriesContainer.getChildren().add(createExpenseCategoryListRow(category));
         }
+    }
+
+    private void toggleVisibility(Node toHide, Node toShow) {
+        toHide.setManaged(false);
+        toHide.setVisible(false);
+        toShow.setManaged(true);
+        toShow.setVisible(true);
     }
 
     public void goToMainScene() {

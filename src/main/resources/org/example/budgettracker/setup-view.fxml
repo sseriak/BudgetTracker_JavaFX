@@ -4,29 +4,42 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<VBox alignment="TOP_CENTER" prefHeight="480.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.budgettracker.SetupSceneController">
+<VBox alignment="TOP_CENTER" prefHeight="480.0" prefWidth="720.0" stylesheets="@css/setup-scene.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.budgettracker.SetupSceneController">
    <children>
-      <HBox alignment="TOP_CENTER" prefWidth="200.0">
+      <HBox alignment="TOP_CENTER" prefHeight="410.0" prefWidth="200.0">
          <children>
             <VBox prefHeight="200.0" prefWidth="320.0">
                <children>
-                  <Label alignment="CENTER" contentDisplay="TOP" prefHeight="30.0" prefWidth="320.0" text="Accounts" />
+                  <Label alignment="CENTER" contentDisplay="TOP" prefWidth="320.0" styleClass="block-name-label" text="Accounts">
+                     <VBox.margin>
+                        <Insets bottom="5.0" />
+                     </VBox.margin></Label>
                   <HBox prefWidth="200.0">
                      <children>
-                        <TextField fx:id="accountNameInput" prefWidth="165.0" promptText="enter name">
+                        <Label styleClass="account-name-label" text="Account name:">
+                           <HBox.margin>
+                              <Insets left="8.0" right="104.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label styleClass="account-amount-label" text="Amount:" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="accountNameInput" minHeight="30.0" minWidth="150.0" prefWidth="170.0" promptText="enter name" styleClass="account-name-input">
                            <HBox.margin>
                               <Insets right="10.0" />
                            </HBox.margin>
                         </TextField>
-                        <TextField fx:id="accountAmountInput" prefWidth="80.0" promptText="amount">
+                        <TextField fx:id="accountAmountInput" minHeight="30.0" prefWidth="80.0" promptText="amount" styleClass="account-amount-input">
                            <HBox.margin>
                               <Insets right="20.0" />
                            </HBox.margin>
                         </TextField>
-                        <Button mnemonicParsing="false" onAction="#addNewAccount" text="+" />
+                        <Button mnemonicParsing="false" onAction="#addNewAccount" styleClass="add-account-button" text="+" />
                      </children>
                      <VBox.margin>
-                        <Insets bottom="20.0" />
+                        <Insets bottom="30.0" />
                      </VBox.margin>
                   </HBox>
                   <VBox fx:id="accountsContainer" prefHeight="200.0" prefWidth="100.0" />
@@ -34,28 +47,50 @@
             </VBox>
             <VBox prefHeight="400.0" prefWidth="320.0">
                <children>
-                  <Label alignment="CENTER" contentDisplay="TOP" prefHeight="30.0" prefWidth="320.0" text="Expense categories" />
+                  <Label alignment="CENTER" contentDisplay="TOP" prefWidth="320.0" styleClass="block-name-label" text="Expense categories">
+                     <VBox.margin>
+                        <Insets bottom="5.0" />
+                     </VBox.margin></Label>
                   <HBox prefWidth="200.0">
                      <children>
-                        <TextField fx:id="categoryNameInput" prefWidth="230.0" promptText="enter category name">
+                        <Label styleClass="category-name-label" text="Category name:">
                            <HBox.margin>
-                              <Insets left="20.0" right="20.0" />
+                              <Insets left="25.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="categoryNameInput" minHeight="30.0" prefWidth="230.0" promptText="enter category name" styleClass="category-name-input">
+                           <HBox.margin>
+                              <Insets left="20.0" right="25.0" />
                            </HBox.margin>
                         </TextField>
-                        <Button mnemonicParsing="false" onAction="#addNewCategory" text="+" />
+                        <Button mnemonicParsing="false" onAction="#addNewCategory" styleClass="add-category-button" text="+" />
                      </children>
                      <VBox.margin>
-                        <Insets bottom="20.0" />
+                        <Insets bottom="30.0" />
                      </VBox.margin>
                   </HBox>
-                  <VBox fx:id="expenseCategoriesContainer" prefHeight="200.0" prefWidth="100.0" />
+                  <ScrollPane hbarPolicy="NEVER" prefHeight="305.0" prefWidth="200.0">
+                     <content>
+                        <VBox fx:id="expenseCategoriesContainer" />
+                     </content>
+                     <padding>
+                        <Insets right="-10.0" />
+                     </padding>
+                  </ScrollPane>
                </children>
             </VBox>
          </children>
+         <VBox.margin>
+            <Insets bottom="10.0" />
+         </VBox.margin>
       </HBox>
-      <Button mnemonicParsing="false" onAction="#goToMainScene" text="Back to main" />
+      <Button mnemonicParsing="false" onAction="#goToMainScene" text="To main" />
    </children>
    <padding>
-      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+      <Insets bottom="10.0" left="20.0" right="20.0" top="10.0" />
    </padding>
 </VBox>

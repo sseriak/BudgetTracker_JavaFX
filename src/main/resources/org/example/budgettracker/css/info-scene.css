@@ -165,9 +165,97 @@
     -fx-border-width: 2 0 0 0; /* Толщина только снизу */
 }
 
+.account-choice-box {
+    -fx-font-size: 12px;
+    -fx-font-weight: normal;
+    -fx-pref-width: 110px;
+    -fx-pref-height: 25px;
+    -fx-background-color: transparent;
+    -fx-text-fill: #556270;
+    -fx-border-width: 0; /* Толщина только снизу */
+    -fx-background-radius: 5;
+}
+
+.account-choice-box .button {
+    -fx-font-weight: normal;
+}
+
+.account-choice-box:hover {
+    -fx-font-size: 12px;
+    -fx-pref-width: 110px;
+    -fx-pref-height: 25px;
+    -fx-background-color: #90CCF4;
+    -fx-text-fill: #556270;
+    -fx-border-width: 0; /* Толщина только снизу */
+    -fx-background-radius: 20;
+}
+
+.account-choice-box .button:hover {
+    -fx-background-color: #D6EFFD;
+}
+
+.context-menu {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent;
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+}
+
+.menu-item:hover {
+    -fx-background-color: #556270;
+}
+
+.menu-item:hover .label {
+    -fx-background-color: #556270;
+    -fx-text-fill: #ffffff;
+}
+
+
+
+.income-row:hover .label, .expense-row:hover .label {
+    -fx-font-weight: bold;
+}
+
 .expense-row .label {
     -fx-text-fill: #F45C5C;
     -fx-background-color: #FDEDED;
+}
+
+.delete-transaction-button {
+    -fx-font-family: "Menlo";
+    -fx-pref-width: 20px;
+    -fx-max-height: 16px;
+    -fx-border-width: 0px;
+    -fx-border-radius: 0;
+    -fx-background-radius: 0;
+    -fx-font-size: 10pt;
+    -fx-font-weight: bold;
+    -fx-text-fill: #556270;
+    -fx-alignment: center;
+    -fx-padding: 0 0 0 0;
+}
+
+.delete-transaction-button.delete-expense {
+    -fx-background-color: #FDEDED;
+}
+
+.delete-transaction-button.delete-income {
+    -fx-background-color: #D9EFE1;
+}
+
+.delete-transaction-button.delete-expense:hover, .delete-transaction-button.delete-income:hover {
+    -fx-background-color: #FBBABA;
+    -fx-text-fill: #556270;
+}
+
+
+.delete-transaction-button:hover {
+    -fx-text-fill: #FF3F34;
+    -fx-font-weight: bold;
+    -fx-border-radius: 0;
+    -fx-background-radius: 0;
 }
 
 .income-row .label {

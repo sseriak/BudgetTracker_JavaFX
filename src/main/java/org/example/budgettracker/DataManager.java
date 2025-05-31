@@ -133,6 +133,12 @@ public class DataManager {
         saveAccounts();
     }
 
+    public void editAccount(Account account, String newName, double newAmount) {
+        account.setName(newName);
+        account.setCurrentAmount(newAmount);
+        saveAccounts();
+    }
+
     public void deleteAccount(String id) {
         accounts.removeIf(account -> account.getId().equals(id));
         saveAccounts();
@@ -174,6 +180,11 @@ public class DataManager {
 
     public void addExpenseCategory(ExpenseCategory category) {
         expenseCategories.add(category);
+        saveExpenseCategories();
+    }
+
+    public void editExpenseCategory(ExpenseCategory category, String newCategoryName) {
+        category.setName(newCategoryName);
         saveExpenseCategories();
     }
 

@@ -1,0 +1,195 @@
+.root {
+    -fx-font-family: "Montserrat";
+    -fx-background-color: #ECECEC;
+    -fx-background-color: #F8F9FA;
+}
+
+.button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #556270;
+    -fx-border-radius: 20px;
+    -fx-border-width: 1px;
+    -fx-border-color: #556270;
+    -fx-border-background: none;
+    -fx-font-size: 12px;
+    -fx-padding: 5px;
+    -fx-cursor: hand;
+    -fx-pref-width: 60px;
+    -fx-pref-height: 40px;
+}
+
+.button:hover {
+    -fx-background-color: #CBD5E1;
+    -fx-background-radius: 20px;
+    -fx-text-fill: #556270;
+}
+
+.block-name-label {
+    -fx-text-fill: #556270;
+    -fx-font-size: 12pt;
+    -fx-font-weight: bold;
+}
+
+.account-name-input, .account-amount-input, .category-name-input {
+    -fx-font-size: 12px;
+    -fx-pref-height: 20px;
+    -fx-min-height: 20px;
+    -fx-background-color: transparent;
+    -fx-text-fill: #556270;
+    -fx-border-color: transparent transparent #556270 transparent; /* Только низ */
+    -fx-border-width: 0 0 2 0; /* Толщина только снизу */
+    -fx-border-radius: 20px;
+    -fx-background-radius: 5;
+}
+
+.account-name-input:hover, .account-amount-input:hover, .category-name-input:hover {
+    -fx-background-color: #D6EFFD;
+    -fx-background-radius: 20px;
+}
+
+.account-name-label, .account-amount-label, .category-name-label {
+    -fx-min-height: 20px;
+    -fx-font-size: 12px;
+    -fx-pref-height: 20px;
+    -fx-background-color: transparent;
+    -fx-text-fill: #556270;
+    -fx-font-weight: bold;
+}
+
+.add-account-button, .add-category-button, .edit-button, .delete-button, .save-button {
+    -fx-font-family: "Menlo";
+    -fx-pref-width: 40px;
+    -fx-max-height: 24px;
+    -fx-border-radius: 20;
+    -fx-border-width: 0px;
+    -fx-background-radius: 20;
+    -fx-font-size: 13pt;
+    -fx-text-fill: white;
+    -fx-alignment: center;
+    -fx-background-color: #556270;
+    -fx-padding: 0 1 1 0;
+}
+
+.add-account-button:hover, .add-category-button:hover {
+    -fx-border-color: #2F855A;
+    -fx-border-width: 0px;
+    -fx-background-radius: 20;
+    -fx-background-color: #88D498;
+    -fx-text-fill: #556270;
+}
+
+.edit-button, .delete-button, .save-button {
+    -fx-pref-width: 22px;
+    -fx-max-height: 20px;
+    -fx-font-size: 9pt;
+    -fx-background-radius: 50%;
+    -fx-border-radius: 50%;
+}
+
+.edit-button {
+    -fx-padding: 0 0 0 5;
+}
+
+.edit-button:hover {
+    -fx-background-radius: 50%;
+    -fx-background-color: #F6E27F;
+    -fx-text-fill: #556270;
+}
+
+.save-button:hover {
+    -fx-background-radius: 50%;
+    -fx-background-color: #88D498;
+    -fx-text-fill: #556270;
+}
+
+.delete-button:hover {
+    -fx-background-radius: 50%;
+    -fx-background-color: #FCAFAF;
+    -fx-text-fill: #556270;
+}
+
+.account-name-list-label, .account-amount-list-label, .category-name-list-label {
+    -fx-font-size: 10pt;
+    -fx-font-weight: bold;
+    -fx-pref-height: 25px;
+    -fx-background-color: transparent;
+    -fx-text-fill: #556270;
+}
+
+.account-name-list-label, .account-change-name-input {
+    -fx-pref-width: 180px;
+}
+
+.account-amount-list-label, .account-change-amount-input {
+    -fx-pref-width: 75px;
+}
+
+.category-name-list-label {
+    -fx-font-size: 9pt;
+}
+
+.category-name-list-label, .category-name-list-input {
+    -fx-pref-width: 230px;
+}
+
+.account-change-name-input, .account-change-amount-input, .category-name-list-input {
+    -fx-font-size: 12px;
+    -fx-pref-height: 25px;
+    -fx-background-color: transparent;
+    -fx-text-fill: #556270;
+    -fx-border-color: transparent transparent #556270 transparent; /* Только низ */
+    -fx-border-width: 0 0 1 0; /* Толщина только снизу */
+    -fx-border-radius: 20px;
+    -fx-background-radius: 5;
+}
+
+.account-change-name-input:hover, .account-change-amount-input:hover, .category-name-list-input:hover {
+    -fx-background-color: #D6EFFD;
+    -fx-background-radius: 20px;
+}
+
+/* SCROLL PANE */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .content {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar {
+    -fx-background-color: transparent; /* фон скроллбара */
+}
+
+.scroll-bar:vertical {
+    -fx-pref-width: 8px; /* ширина вертикальной полосы */
+}
+
+.scroll-bar:horizontal {
+    -fx-pref-height: 8px; /* высота горизонтальной полосы */
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #556270; /* сам ползунок */
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #90CCF4;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent; /* фон "дорожки" */
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+

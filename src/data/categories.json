@@ -1,13 +1,37 @@
 [ {
-  "id" : "da2d347e-8c9e-4b6d-a352-adff04992b77",
+  "id" : "fc6a4f49-f610-4a43-95ac-b507b32bfddc",
   "name" : "Clothes"
+}, {
+  "id" : "680a7c4b-1ace-45d5-9215-227db9576c83",
+  "name" : "Entertainment"
 }, {
   "id" : "f3585c6a-fbef-4779-b149-ae230155b52a",
   "name" : "Food"
 }, {
+  "id" : "3dfcd902-2832-4dda-bed3-021e42f5bc29",
+  "name" : "Gadgets"
+}, {
   "id" : "507b3168-380b-47a4-ab4e-b2d0f502e1a9",
   "name" : "Health"
 }, {
-  "id" : "4e3a5f79-afa0-4fe2-a611-2d2559b9636c",
-  "name" : "Subscription"
+  "id" : "efe239ce-f1dd-44c4-9085-b0bdba84d870",
+  "name" : "Household items"
+}, {
+  "id" : "c8f424cc-e955-400a-8e3d-c0ec266f2ab1",
+  "name" : "Insurance"
+}, {
+  "id" : "0b53a5e1-a913-4150-8ff1-3b49221c892c",
+  "name" : "Internet"
+}, {
+  "id" : "c8d6c57a-4098-4a2f-8e08-cf6473a43a14",
+  "name" : "Mobile"
+}, {
+  "id" : "20a40be8-16fc-4314-85b6-791f4263ea3f",
+  "name" : "Other"
+}, {
+  "id" : "f228ffcf-714c-4b8d-a0a4-ce98281f6a27",
+  "name" : "Rent"
+}, {
+  "id" : "3ed166c0-ca35-4f98-a41e-5204ab14a0cc",
+  "name" : "Subscriptions"
 } ]

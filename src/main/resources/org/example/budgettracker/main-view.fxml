@@ -57,32 +57,61 @@
                </HBox>
             </children>
             <VBox.margin>
-               <Insets bottom="10.0" />
+               <Insets bottom="15.0" />
             </VBox.margin>
          </HBox>
-         <HBox prefHeight="320.0" prefWidth="200.0">
+         <HBox fx:id="viewContainer" prefHeight="320.0" prefWidth="680.0">
             <children>
-               <StackPane fx:id="chartContainer" minHeight="300.0" minWidth="300.0" prefHeight="300.0" prefWidth="450.0">
+               <VBox prefHeight="200.0" prefWidth="540.0">
+                  <children>
+                     <Label styleClass="chart-name-label" text="Expenses:">
+                        <VBox.margin>
+                           <Insets left="113.0" />
+                        </VBox.margin>
+                     </Label>
+                     <StackPane fx:id="chartContainer" minHeight="300.0" minWidth="300.0" prefHeight="300.0" prefWidth="450.0" />
+                  </children>
                   <HBox.margin>
-                     <Insets right="10.0" />
-                  </HBox.margin></StackPane>
-               <VBox fx:id="accountContainer" prefHeight="200.0" prefWidth="220.0">
+                     <Insets />
+                  </HBox.margin>
+               </VBox>
+               <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="220.0">
+                  <children>
+                     <Label styleClass="account-list-header" text="Amount of funds:">
+                        <VBox.margin>
+                           <Insets bottom="20.0" />
+                        </VBox.margin>
+                     </Label>
+                     <VBox fx:id="accountContainer" prefHeight="200.0" prefWidth="220.0">
+                        <VBox.margin>
+                           <Insets />
+                        </VBox.margin>
+                        <padding>
+                           <Insets left="15.0" />
+                        </padding></VBox>
+                  </children>
                   <HBox.margin>
-                     <Insets top="20.0" />
-                  </HBox.margin></VBox>
+                     <Insets />
+                  </HBox.margin>
+               </VBox>
             </children>
             <VBox.margin>
                <Insets bottom="20.0" />
             </VBox.margin>
          </HBox>
-         <HBox alignment="BOTTOM_CENTER" maxHeight="50.0" prefWidth="200.0">
+         <HBox alignment="CENTER" maxHeight="50.0" prefWidth="200.0">
             <children>
                <Button fx:id="addExpenseButton" mnemonicParsing="false" styleClass="button-transaction, minus" text="-">
                   <font>
                      <Font size="25.0" />
                   </font>
                   <HBox.margin>
-                     <Insets right="580.0" />
+                     <Insets right="240.0" />
+                  </HBox.margin>
+               </Button>
+               <Button minHeight="50.0" minWidth="100.0" mnemonicParsing="false" onAction="#onChangeViewClick" styleClass="change-view-button" text="Change view">
+                  <HBox.margin>
+                     <Insets right="240.0" />
                   </HBox.margin>
                </Button>
                <Button fx:id="addIncomeButton" mnemonicParsing="false" styleClass="button-transaction, plus" text="+">

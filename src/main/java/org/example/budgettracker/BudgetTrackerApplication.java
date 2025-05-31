@@ -41,14 +41,14 @@ public class BudgetTrackerApplication extends Application {
         // change view when model property changes:
         model.currentViewProperty().addListener((_, _, newView) -> {
             if (newView == Model.View.MAIN) {
-                mainSceneController.renderChart();
-                mainSceneController.renderAccountList();
+                mainSceneController.renderCurrentView();
             }
             if (newView == Model.View.SETUP) {
                 setupSceneController.renderAccountsList();
                 setupSceneController.renderExpenseCategoriesList();
             }
             if (newView == Model.View.INFO) {
+                infoSceneController.updateChoiceBox();
                 infoSceneController.renderTable();
             }
             scene.setRoot(viewFromModel(newView));
@@ -57,7 +57,7 @@ public class BudgetTrackerApplication extends Application {
         stage.setResizable(false);
         stage.setTitle("Track your budget");
         stage.setScene(scene);
-        mainSceneController.renderChart();
+        mainSceneController.renderCurrentView();
 
         stage.show();
     }

@@ -12,4 +12,11 @@
   "regular" : false,
   "category" : "Salary",
   "depositTo" : "Sparkasse"
+}, {
+  "id" : "1842b9da-228d-4cff-8a12-af9c1b71a213",
+  "amount" : 1000.0,
+  "date" : [ 2025, 5, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
 } ]
