@@ -1,43 +1,2864 @@
 [ {
-  "id" : "9af0191a-473b-4264-aa63-73edcc624299",
-  "amount" : -20.0,
+  "id" : "eb3aa226-c205-4861-ad7f-996ead8efe8a",
+  "amount" : -800.0,
+  "date" : [ 2024, 1, 31 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "fa0dcdc0-3508-4213-b4fd-5e863fa5f0dd",
+  "amount" : -50.0,
+  "date" : [ 2024, 1, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "1c8d178e-7138-4353-9162-e92fe99d52ec",
+  "amount" : -15.0,
+  "date" : [ 2024, 1, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "e83b60b3-92ff-4419-8d71-6be13769e30c",
+  "amount" : -100.0,
+  "date" : [ 2024, 1, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "9d38093f-36e0-4c3e-8cd6-fb466570c6d6",
+  "amount" : -40.0,
+  "date" : [ 2024, 1, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "695ea37a-6d7f-4e19-98db-7bac58e31b4c",
+  "amount" : -12.26,
+  "date" : [ 2024, 1, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0facad9e-4b13-42e9-8062-8c8a24cb366a",
+  "amount" : -19.8,
+  "date" : [ 2024, 1, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "c8628651-26a4-44ea-989c-d3569f332807",
+  "amount" : -6.17,
+  "date" : [ 2024, 1, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "7feda204-6b01-429a-bab1-0e2734dff5de",
+  "amount" : -17.52,
+  "date" : [ 2024, 1, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "8fa8f2b8-86e5-40b1-b880-9d3938c21e00",
+  "amount" : -6.7,
+  "date" : [ 2024, 1, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "8d9977c0-7937-447d-9255-2ca0d430e32b",
+  "amount" : -17.1,
+  "date" : [ 2024, 1, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1752a5b5-93b4-452d-afa8-2b5f5ed3f25c",
+  "amount" : -9.84,
+  "date" : [ 2024, 1, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b57173d1-bc8c-4360-bb2c-e26c4b0278c9",
+  "amount" : -16.44,
+  "date" : [ 2024, 1, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "fdf35738-9a76-4cf7-b18c-d76e3f76cf85",
+  "amount" : -16.29,
+  "date" : [ 2024, 1, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "027e1126-95fb-4ca3-8512-2b1818352411",
+  "amount" : -12.1,
+  "date" : [ 2024, 1, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a83d87bf-db72-4216-ab0b-495c7e01497b",
+  "amount" : -14.72,
+  "date" : [ 2024, 1, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "f1854269-a65a-466a-bbd2-b774b658e5d5",
+  "amount" : -12.54,
+  "date" : [ 2024, 1, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "906dfe63-26be-4f3e-b90d-e4e646d32d71",
+  "amount" : -8.37,
+  "date" : [ 2024, 1, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "84d462cd-7451-4255-8d3d-6b4a0c321f35",
+  "amount" : -5.31,
+  "date" : [ 2024, 1, 31 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "18c0a8e8-84c6-451e-93df-f4a0cdefd7bb",
+  "amount" : -5.42,
+  "date" : [ 2024, 1, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "f4cfd57d-0db9-460f-a549-716fb7c8b4b3",
+  "amount" : -6.08,
+  "date" : [ 2024, 1, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "9a865eff-7cea-491e-829e-3f50a6506ad7",
+  "amount" : -66.73,
+  "date" : [ 2024, 1, 3 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "df192ad3-16e9-48ba-9b4f-cb5b5b0f4b5a",
+  "amount" : -134.89,
+  "date" : [ 2024, 1, 18 ],
+  "regular" : false,
+  "category" : "Health",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "d2c7c9a3-2649-447c-a568-4d0013738059",
+  "amount" : -81.04,
+  "date" : [ 2024, 1, 2 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "486e3944-9b8c-4c59-8208-84fe826cc95e",
+  "amount" : -73.81,
+  "date" : [ 2024, 1, 7 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "7deee4d6-9037-4ffb-b7ef-40a5025d6472",
+  "amount" : -800.0,
+  "date" : [ 2024, 2, 29 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "0513b5ed-14b0-425c-82ba-261c561d3ed2",
+  "amount" : -50.0,
+  "date" : [ 2024, 2, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "8fd7034b-fe53-44e2-a553-398f43be40e1",
+  "amount" : -15.0,
+  "date" : [ 2024, 2, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "78582aa8-4d9b-4d89-9b53-5d55ef0e637a",
+  "amount" : -100.0,
+  "date" : [ 2024, 2, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "df5b6232-792e-4111-8de6-aacb8460e941",
+  "amount" : -40.0,
+  "date" : [ 2024, 2, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "129f8d07-ed9b-418c-a925-87d517c7a282",
+  "amount" : -6.13,
+  "date" : [ 2024, 2, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5ad5bfa9-7e0a-4577-ab4e-5a2e445c0f14",
+  "amount" : -15.34,
+  "date" : [ 2024, 2, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "721a463e-e5f0-4dcc-8e84-2cebd3ef8cb3",
+  "amount" : -10.93,
+  "date" : [ 2024, 2, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "2a111878-aafb-4888-b7f8-38239dbecb67",
+  "amount" : -19.67,
+  "date" : [ 2024, 2, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1807c81a-bf39-4d3b-a5e0-97d633e50eb6",
+  "amount" : -6.58,
+  "date" : [ 2024, 2, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0b6731fa-c6bf-4f12-9daf-a54667a0e1ee",
+  "amount" : -9.13,
+  "date" : [ 2024, 2, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d59c2225-e2b8-4487-8084-00ddd2318f60",
+  "amount" : -18.17,
+  "date" : [ 2024, 2, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "571ab5aa-c811-47b2-aa58-c005c83f79c4",
+  "amount" : -6.67,
+  "date" : [ 2024, 2, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5fa4eb5e-d442-4b4b-83d7-56248a2ce3de",
+  "amount" : -15.71,
+  "date" : [ 2024, 2, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "9961399a-57e8-41f0-b0cb-4d1d3169c042",
+  "amount" : -10.97,
+  "date" : [ 2024, 2, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "ca5730e3-8906-46ed-9cca-7a5a12d06853",
+  "amount" : -11.67,
+  "date" : [ 2024, 2, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "735c1478-c18e-47a6-8365-592056128035",
+  "amount" : -14.04,
+  "date" : [ 2024, 2, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "7921d6b1-72ee-4ed4-a2ce-cecc6fcc99f2",
+  "amount" : -8.63,
+  "date" : [ 2024, 2, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "29184118-f653-4f01-8c6f-52894410766d",
+  "amount" : -7.31,
+  "date" : [ 2024, 2, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "c5d3e699-5c41-477f-bd68-b7f693f72bfc",
+  "amount" : -9.34,
+  "date" : [ 2024, 2, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "3c511134-0c2d-489a-b1a9-0f8ae0f8d820",
+  "amount" : -121.24,
+  "date" : [ 2024, 2, 24 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "83c3218c-6a3e-44c8-9e21-067ea9a9b7cd",
+  "amount" : -76.08,
+  "date" : [ 2024, 2, 27 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "149978e3-b681-44b2-a6e5-8383a991241b",
+  "amount" : -208.67,
+  "date" : [ 2024, 2, 8 ],
+  "regular" : false,
+  "category" : "Clothes",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "84b3cc6a-33f1-4202-b501-fce92c136dc3",
+  "amount" : -56.34,
+  "date" : [ 2024, 2, 27 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "f269e1c4-fbf3-46dc-9e94-f2f8e600683c",
+  "amount" : -800.0,
+  "date" : [ 2024, 3, 31 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "4a326f67-6d3f-467b-9e29-91a56cd33680",
+  "amount" : -50.0,
+  "date" : [ 2024, 3, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "a4a4e535-8cd1-4386-ae1e-b50ab59fa0e1",
+  "amount" : -15.0,
+  "date" : [ 2024, 3, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "085d1ba8-c7ec-4538-beb4-2e3482e19b1e",
+  "amount" : -100.0,
+  "date" : [ 2024, 3, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "4cdf2eed-a930-45a3-a230-22a0b94c3e10",
+  "amount" : -40.0,
+  "date" : [ 2024, 3, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "64c5987a-e65f-4d3f-bcd5-7a9bf57f703f",
+  "amount" : -16.73,
+  "date" : [ 2024, 3, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "92169779-fc24-4cae-a8c7-7f96e456e36a",
+  "amount" : -5.46,
+  "date" : [ 2024, 3, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "988c2ac7-5158-4fd7-8d96-fc63f74cbe74",
+  "amount" : -14.58,
+  "date" : [ 2024, 3, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "80ac2e2e-b1ce-44fe-ac0e-97d0b5abf49c",
+  "amount" : -5.32,
+  "date" : [ 2024, 3, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "25720945-6497-483d-8952-f609046f28bd",
+  "amount" : -16.69,
+  "date" : [ 2024, 3, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "aab2b4e8-7e9f-4c8f-81a0-33ccf25844f0",
+  "amount" : -17.99,
+  "date" : [ 2024, 3, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "cb643488-90d1-4410-ae41-3006833121b3",
+  "amount" : -19.86,
+  "date" : [ 2024, 3, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0f8423ed-7fe6-44d5-ab7b-f84f561b57e3",
+  "amount" : -17.41,
+  "date" : [ 2024, 3, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d1b79f71-7bed-4861-8604-b25ae99026f1",
+  "amount" : -7.47,
+  "date" : [ 2024, 3, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5988bf77-a804-4e00-a047-697712b7e0c7",
+  "amount" : -17.86,
+  "date" : [ 2024, 3, 31 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "ceec87d2-040a-4678-a7d9-be1e4d91c718",
+  "amount" : -5.07,
+  "date" : [ 2024, 3, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b86766c5-e134-4afa-b756-6ab371d74cda",
+  "amount" : -19.46,
+  "date" : [ 2024, 3, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "ef9569e5-2ce5-4f77-8f9f-c4ab24362a22",
+  "amount" : -13.68,
+  "date" : [ 2024, 3, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "11dc14d1-a498-4c31-802f-212cda0d5ed1",
+  "amount" : -7.48,
+  "date" : [ 2024, 3, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d9e7a259-cebc-442c-a731-9571def5acf5",
+  "amount" : -12.64,
+  "date" : [ 2024, 3, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0f2f27b1-8f01-4021-8890-ecb95b71b135",
+  "amount" : -11.01,
+  "date" : [ 2024, 3, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "ef61f6a8-709e-4599-8751-daac8e98bb96",
+  "amount" : -147.65,
+  "date" : [ 2024, 3, 24 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "b6782d8a-f3dc-49ea-8f1c-914c9e2d3835",
+  "amount" : -31.15,
+  "date" : [ 2024, 3, 10 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "5c1edc42-f8fc-4532-8c59-6525c8176f2d",
+  "amount" : -800.0,
+  "date" : [ 2024, 4, 30 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "6cc4bbcd-e606-4106-9a79-3c11c0fec6af",
+  "amount" : -50.0,
+  "date" : [ 2024, 4, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "5f82d4bd-893c-4979-90ac-b8424854a663",
+  "amount" : -15.0,
+  "date" : [ 2024, 4, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "673710d9-4f34-420f-a3c6-2385fbd91fbf",
+  "amount" : -100.0,
+  "date" : [ 2024, 4, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "af129e5e-7cbf-4cfe-9fc8-4ad4a0d7dac0",
+  "amount" : -40.0,
+  "date" : [ 2024, 4, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "3b701c08-db30-45d5-83aa-04751d004dd8",
+  "amount" : -13.52,
+  "date" : [ 2024, 4, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "174026c8-a253-4f36-a783-4a10e4b1cc53",
+  "amount" : -5.77,
+  "date" : [ 2024, 4, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "dc6f3dd3-a489-4930-8db1-3b7e364d1f8c",
+  "amount" : -14.16,
+  "date" : [ 2024, 4, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "107cb65a-8aa9-4ec4-90df-64bf16a6f9af",
+  "amount" : -5.54,
+  "date" : [ 2024, 4, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1a6b2ec2-824a-420f-88a0-9844f160b040",
+  "amount" : -5.51,
+  "date" : [ 2024, 4, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5584f995-9533-4fc8-ac12-72006325b386",
+  "amount" : -5.42,
+  "date" : [ 2024, 4, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "23baf3e3-6a99-4cad-afb2-d5a5f4e6eeb6",
+  "amount" : -12.39,
+  "date" : [ 2024, 4, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "bd00b18c-305a-4c40-812d-361046e10971",
+  "amount" : -7.46,
+  "date" : [ 2024, 4, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b1840754-b698-4d1e-a090-28085f6f0328",
+  "amount" : -8.55,
+  "date" : [ 2024, 4, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "3f09a4ea-ef80-44b5-883a-a4a58a09a0bf",
+  "amount" : -6.11,
+  "date" : [ 2024, 4, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0e150b87-679c-4aa5-b12c-9151da853e67",
+  "amount" : -13.21,
+  "date" : [ 2024, 4, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "324e68e2-578f-4c63-86c7-858e10ac8110",
+  "amount" : -18.09,
+  "date" : [ 2024, 4, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "8229ef98-df98-4a0f-8bf4-c66f73816bf2",
+  "amount" : -12.97,
+  "date" : [ 2024, 4, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a4743d33-76d8-42d2-b552-6fabce3870e4",
+  "amount" : -6.45,
+  "date" : [ 2024, 4, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "71191ca5-ad6a-41bb-bc57-0f2bc8a0257c",
+  "amount" : -16.73,
+  "date" : [ 2024, 4, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "96e6159b-43f0-4666-8dc5-413203c45c93",
+  "amount" : -146.06,
+  "date" : [ 2024, 4, 25 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "98720243-9b1d-4982-bad4-a7ea573e0940",
+  "amount" : -85.72,
+  "date" : [ 2024, 4, 8 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "15e20f3b-ed97-48a5-8afa-1c10c3feb4a8",
+  "amount" : -218.11,
+  "date" : [ 2024, 4, 28 ],
+  "regular" : false,
+  "category" : "Clothes",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "782d1b47-e4ec-4fb8-881c-8f8e68e39ba4",
+  "amount" : -48.87,
+  "date" : [ 2024, 4, 26 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "432ce8af-d2c6-46f0-8549-cd312d358aea",
+  "amount" : -800.0,
+  "date" : [ 2024, 5, 31 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "97cf5ab4-f21e-4949-aae4-8b1910212cbb",
+  "amount" : -50.0,
+  "date" : [ 2024, 5, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "ec8a5eea-b271-4c6d-b18e-626a72ad7e41",
+  "amount" : -15.0,
+  "date" : [ 2024, 5, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "ae2b1ec4-8a08-4ec1-ae92-da4629a8a51c",
+  "amount" : -100.0,
+  "date" : [ 2024, 5, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "efaa26ff-df90-43dd-8616-74c4e024db6c",
+  "amount" : -40.0,
+  "date" : [ 2024, 5, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "aaf140fd-d7c7-4bdc-9ec8-6000a2d7de26",
+  "amount" : -15.03,
+  "date" : [ 2024, 5, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "8b6e1d8d-99d1-4f35-8963-c1aca38f7615",
+  "amount" : -15.41,
+  "date" : [ 2024, 5, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d988bc9f-dbdb-4772-a3db-43ffe72a3fb3",
+  "amount" : -8.83,
+  "date" : [ 2024, 5, 31 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "054029ae-467f-4756-a1d5-a72e43def96b",
+  "amount" : -11.83,
+  "date" : [ 2024, 5, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "cb3076c4-3afe-4045-baa9-4b0fe9a4018e",
+  "amount" : -15.35,
+  "date" : [ 2024, 5, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d70b0ad4-ed54-4c40-869a-e090ee0a0f78",
+  "amount" : -5.65,
+  "date" : [ 2024, 5, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b3a4d529-a8f4-46e8-a3fd-218426f2aa76",
+  "amount" : -6.75,
+  "date" : [ 2024, 5, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d2b103c6-6b63-494e-a70e-a991144211b8",
+  "amount" : -6.97,
+  "date" : [ 2024, 5, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "cf2e1d0a-b8d8-4bb8-8db7-08f3bc8f0a97",
+  "amount" : -8.08,
+  "date" : [ 2024, 5, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "9021511c-ee0b-4674-a71a-97cfc74f7a94",
+  "amount" : -13.39,
+  "date" : [ 2024, 5, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "01bf1a14-a888-4a58-80c3-d922befd9535",
+  "amount" : -9.7,
+  "date" : [ 2024, 5, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "70404b53-32c9-4932-b2ff-1dc68fe83143",
+  "amount" : -9.7,
+  "date" : [ 2024, 5, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "28b0b557-d757-4509-8061-1a2bc77ec37f",
+  "amount" : -9.07,
+  "date" : [ 2024, 5, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "78024293-a070-4cb6-8a5c-4de67db6f940",
+  "amount" : -18.38,
+  "date" : [ 2024, 5, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "98bd5103-320c-4187-830f-bcfc016944ba",
+  "amount" : -18.06,
+  "date" : [ 2024, 5, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "56a660ce-6f24-4f53-93bd-2dafa58a6c39",
+  "amount" : -5.48,
+  "date" : [ 2024, 5, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "23fd5220-3dae-4dcf-8bb3-bba9882dcad9",
+  "amount" : -81.92,
+  "date" : [ 2024, 5, 7 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "d2556d5d-0d57-4226-8194-d628101cab44",
+  "amount" : -80.11,
+  "date" : [ 2024, 5, 31 ],
+  "regular" : false,
+  "category" : "Health",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "88c62a57-3721-4795-afda-25f737e991ab",
+  "amount" : -91.49,
+  "date" : [ 2024, 5, 5 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "b43f53f9-e14d-4051-862e-150e7ee504e8",
+  "amount" : -186.48,
+  "date" : [ 2024, 5, 31 ],
+  "regular" : false,
+  "category" : "Clothes",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "5d13adc2-a551-4639-929b-5e999b2f756d",
+  "amount" : -49.32,
+  "date" : [ 2024, 5, 31 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "71f81745-1550-4e51-81f5-79b854453e7b",
+  "amount" : -800.0,
+  "date" : [ 2024, 6, 30 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "5d417832-139d-415f-90b2-dcb2fbc2b578",
+  "amount" : -50.0,
+  "date" : [ 2024, 6, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "ad58ef19-1046-43ce-89ad-73b43a5a31ee",
+  "amount" : -15.0,
+  "date" : [ 2024, 6, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "8c58454a-b570-425a-b375-a7b485f1e19c",
+  "amount" : -100.0,
+  "date" : [ 2024, 6, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "a2b6c383-1726-4b72-be8e-20b4ab590403",
+  "amount" : -40.0,
+  "date" : [ 2024, 6, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "767813f9-a95e-4574-844d-0c8985224e89",
+  "amount" : -10.3,
+  "date" : [ 2024, 6, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "63e43073-8550-4b8f-bc61-bc3135bc5a9c",
+  "amount" : -19.26,
+  "date" : [ 2024, 6, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "446042c7-aaaa-414f-8774-0ca7b915a03a",
+  "amount" : -18.09,
+  "date" : [ 2024, 6, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "93b03e62-3fd2-409e-9eaf-7715f748aad0",
+  "amount" : -10.78,
+  "date" : [ 2024, 6, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "9122d66a-246e-4ae5-ab72-06bcb4ef350e",
+  "amount" : -8.57,
+  "date" : [ 2024, 6, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0ce2600a-e251-41c7-8f8c-ef18f3dbdb71",
+  "amount" : -15.27,
+  "date" : [ 2024, 6, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b1f92d20-4e86-496e-bc8f-c3281e4de6c4",
+  "amount" : -7.92,
+  "date" : [ 2024, 6, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "c94cd822-3bef-4c5b-b48e-0969bc0145ac",
+  "amount" : -17.55,
+  "date" : [ 2024, 6, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "8d02ae2b-780a-43e9-9fca-cc20193bcff6",
+  "amount" : -7.42,
+  "date" : [ 2024, 6, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "320e940c-c46b-462a-80c3-ba59d2bc1f3a",
+  "amount" : -6.08,
+  "date" : [ 2024, 6, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "629eeb46-d749-4ca6-9ac8-70bddbcf7d36",
+  "amount" : -6.48,
+  "date" : [ 2024, 6, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "927e7042-a8fd-4174-b514-f2627551d1b3",
+  "amount" : -14.62,
+  "date" : [ 2024, 6, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0914f65b-8b8a-4a0b-956b-ce71e26527ea",
+  "amount" : -9.76,
+  "date" : [ 2024, 6, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "bd8f5d86-0bc4-4871-a5d3-4c082cf148bf",
+  "amount" : -11.45,
+  "date" : [ 2024, 6, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "ee6150c8-697e-4c9a-b098-0282af503437",
+  "amount" : -6.93,
+  "date" : [ 2024, 6, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "67c2f3a7-696b-44db-953c-d4dd1ed54932",
+  "amount" : -133.57,
+  "date" : [ 2024, 6, 27 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "7ed3cf0a-233c-4831-9bc6-3f948bd385ff",
+  "amount" : -112.28,
+  "date" : [ 2024, 6, 27 ],
+  "regular" : false,
+  "category" : "Health",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "74b4d82b-9583-4981-815d-4863a6be200c",
+  "amount" : -87.74,
+  "date" : [ 2024, 6, 13 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "a01d2f88-7115-4a3d-b91b-74ee900fb689",
+  "amount" : -67.6,
+  "date" : [ 2024, 6, 5 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "b338e0b1-d590-4c49-a286-588e3ad86f00",
+  "amount" : -800.0,
+  "date" : [ 2024, 7, 31 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "f8f974ca-4346-4272-90f4-3c633f94f9d9",
+  "amount" : -50.0,
+  "date" : [ 2024, 7, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "7c9153dc-8b71-4d80-903b-1cdb453041f6",
+  "amount" : -15.0,
+  "date" : [ 2024, 7, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "d189b071-a075-4a73-81eb-de5a5459a7e8",
+  "amount" : -100.0,
+  "date" : [ 2024, 7, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "e5df0266-cc33-4302-9f4c-a1bcc88ad025",
+  "amount" : -40.0,
+  "date" : [ 2024, 7, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "b57d6058-5fb2-490a-acb0-28aad2e66aad",
+  "amount" : -12.99,
+  "date" : [ 2024, 7, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "4240a37a-e0a3-497e-aba3-3cf621e91a4d",
+  "amount" : -15.06,
+  "date" : [ 2024, 7, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a15e2344-639f-4539-9b4b-bb727b718101",
+  "amount" : -10.6,
+  "date" : [ 2024, 7, 31 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0b17418f-ba40-4278-a384-bbe5bb591080",
+  "amount" : -16.03,
+  "date" : [ 2024, 7, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "fc4e0540-3c0b-4f90-9df0-4c8e511b570b",
+  "amount" : -13.05,
+  "date" : [ 2024, 7, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "c2829f59-1ef4-4781-98b1-cceeea787f5d",
+  "amount" : -16.82,
+  "date" : [ 2024, 7, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "325fc888-5db9-4e1c-8a5e-a76ad96107f9",
+  "amount" : -15.52,
+  "date" : [ 2024, 7, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b97950c2-da53-47fd-bdee-2c1869f7cc82",
+  "amount" : -16.15,
+  "date" : [ 2024, 7, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "e8c89645-d766-4265-a7f3-4ad4e5a27905",
+  "amount" : -16.54,
+  "date" : [ 2024, 7, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "4da313f4-f573-4c44-92bf-18aab4337a32",
+  "amount" : -10.8,
+  "date" : [ 2024, 7, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d407c12e-0dfe-4322-85c4-b4d4bcc39a98",
+  "amount" : -19.5,
+  "date" : [ 2024, 7, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "4b474db7-2f70-441e-9f70-175f0c4dc37d",
+  "amount" : -18.21,
+  "date" : [ 2024, 7, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d3955d97-8884-497f-abda-4925885eee72",
+  "amount" : -8.14,
+  "date" : [ 2024, 7, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b68c48d2-a255-4441-8715-7df296cfa6a0",
+  "amount" : -15.36,
+  "date" : [ 2024, 7, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "6b0676c6-c722-46f7-866d-12b467071103",
+  "amount" : -5.19,
+  "date" : [ 2024, 7, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1e08781a-ee14-4e9b-9bd7-f162348c5394",
+  "amount" : -9.93,
+  "date" : [ 2024, 7, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "ea07de19-3c63-4f09-9b14-0defa73c37d5",
+  "amount" : -141.7,
+  "date" : [ 2024, 7, 9 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "4807d635-3770-4045-9329-f1ae064881b4",
+  "amount" : -123.45,
+  "date" : [ 2024, 7, 26 ],
+  "regular" : false,
+  "category" : "Health",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "ed8bf91d-6fe9-43d8-a476-71d9a15c0cff",
+  "amount" : -99.83,
+  "date" : [ 2024, 7, 29 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "8850e419-91c2-492b-b956-ea7377f86873",
+  "amount" : -162.36,
+  "date" : [ 2024, 7, 23 ],
+  "regular" : false,
+  "category" : "Clothes",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "dcf69462-c6da-4502-b231-0d4a2052225e",
+  "amount" : -51.01,
+  "date" : [ 2024, 7, 12 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "ca2d1747-87fb-4f92-ae79-0f32a1623cc5",
+  "amount" : -800.0,
+  "date" : [ 2024, 8, 31 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "8c4b01c1-d413-439d-b3c1-a096ba65d57d",
+  "amount" : -50.0,
+  "date" : [ 2024, 8, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "8b8730c8-d1f5-40fd-8b3d-8095818684cc",
+  "amount" : -15.0,
+  "date" : [ 2024, 8, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "6b9548b3-f6fc-4666-8be3-9cb8b8a757aa",
+  "amount" : -100.0,
+  "date" : [ 2024, 8, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "1cc63aac-67e3-405b-a4da-3ed24c0b7397",
+  "amount" : -40.0,
+  "date" : [ 2024, 8, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "de9f5a92-52bd-415b-a509-f57bd8d8a3be",
+  "amount" : -11.55,
+  "date" : [ 2024, 8, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "f3fc5251-985b-4ee1-97ab-c73098921331",
+  "amount" : -12.93,
+  "date" : [ 2024, 8, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b68b15b0-7b7d-421a-a5b9-6657b0486755",
+  "amount" : -15.78,
+  "date" : [ 2024, 8, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "56144010-edcb-48c6-b736-17ada2b7cb6a",
+  "amount" : -16.88,
+  "date" : [ 2024, 8, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "06e76cbb-094f-49d5-b825-3471e0062012",
+  "amount" : -13.47,
+  "date" : [ 2024, 8, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0a9207ea-2c07-4475-869a-952ff992987b",
+  "amount" : -16.07,
+  "date" : [ 2024, 8, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0bfb6571-708e-4ee1-b2e2-a1a85e2fef97",
+  "amount" : -7.63,
+  "date" : [ 2024, 8, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "603dd3f4-cfd4-498b-92b9-89645fb8c0ee",
+  "amount" : -15.71,
+  "date" : [ 2024, 8, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "31e86495-2e40-4c58-bf9a-b7e90c0c615d",
+  "amount" : -15.09,
+  "date" : [ 2024, 8, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "8fae9056-3f06-4b3e-9d9c-3085c3eb3abf",
+  "amount" : -17.2,
+  "date" : [ 2024, 8, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "215b6012-a7a9-4a55-8731-3f8d1a1ccea4",
+  "amount" : -13.9,
+  "date" : [ 2024, 8, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "52ce40b0-0181-4b56-bb76-30f9b626bd9c",
+  "amount" : -7.61,
+  "date" : [ 2024, 8, 31 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "086f19d5-5ff5-4254-9b2c-b7bf264d195e",
+  "amount" : -17.59,
+  "date" : [ 2024, 8, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "adaaf7ef-9ce5-4d2b-aa6d-53ba06d59cdf",
+  "amount" : -9.83,
+  "date" : [ 2024, 8, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "7b958424-d110-432e-93da-7012fd2b7360",
+  "amount" : -13.46,
+  "date" : [ 2024, 8, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "c8f91110-8cde-4f25-9276-7a6c2929103d",
+  "amount" : -12.85,
+  "date" : [ 2024, 8, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "103b9472-0661-4c82-a5e6-fee1d9984585",
+  "amount" : -55.1,
+  "date" : [ 2024, 8, 30 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "37323062-5e17-4757-8247-adb5bd181269",
+  "amount" : -120.83,
+  "date" : [ 2024, 8, 29 ],
+  "regular" : false,
+  "category" : "Health",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "750450c3-6444-41ca-aa26-cce9afb657c8",
+  "amount" : -80.56,
+  "date" : [ 2024, 8, 17 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "ca726d28-8b89-4fcf-973b-afdf1a43a039",
+  "amount" : -47.58,
+  "date" : [ 2024, 8, 29 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "644277cc-1fdf-409a-9235-f92a362bf8d6",
+  "amount" : -800.0,
+  "date" : [ 2024, 9, 30 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "1f34a401-21cc-47aa-8767-4ea5a05018e5",
+  "amount" : -50.0,
+  "date" : [ 2024, 9, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "299aaafc-247b-4faa-8002-327d09f06a65",
+  "amount" : -15.0,
+  "date" : [ 2024, 9, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "204cac83-f578-4829-831b-40400a7f5ed4",
+  "amount" : -100.0,
+  "date" : [ 2024, 9, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "8ee895c8-567b-4ea3-b250-611ae43a4399",
+  "amount" : -40.0,
+  "date" : [ 2024, 9, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "d23e2ba8-70b3-48d2-bfd2-372679556e6d",
+  "amount" : -16.09,
+  "date" : [ 2024, 9, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "6833489c-4487-46f8-852b-a89da8bc3d8d",
+  "amount" : -7.53,
+  "date" : [ 2024, 9, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "c1922bd4-f350-43e9-a2aa-4be9d6c64e3e",
+  "amount" : -14.83,
+  "date" : [ 2024, 9, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "bcd8b723-9cee-4181-936d-d44f8207393f",
+  "amount" : -10.66,
+  "date" : [ 2024, 9, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "e676a383-83b7-4e61-8e64-2e581875c71f",
+  "amount" : -16.26,
+  "date" : [ 2024, 9, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "387aee21-4934-4cce-882f-7f5df17dae29",
+  "amount" : -6.77,
+  "date" : [ 2024, 9, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b3d262c8-db4e-4489-87e7-79491e9a3b11",
+  "amount" : -14.27,
+  "date" : [ 2024, 9, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "bf9a91f4-3244-438d-942e-e99fb42564da",
+  "amount" : -11.85,
+  "date" : [ 2024, 9, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "7cbbc8de-cd73-44ab-b18a-315a29a826b5",
+  "amount" : -10.56,
+  "date" : [ 2024, 9, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "57003c5b-2b1a-4592-9632-e526c76ad27b",
+  "amount" : -18.43,
+  "date" : [ 2024, 9, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "142f5e2e-0a0a-45ee-94b6-6e8053b78adf",
+  "amount" : -7.61,
+  "date" : [ 2024, 9, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5ee5ae39-a740-4652-9efb-a890ccfd8a6e",
+  "amount" : -16.68,
+  "date" : [ 2024, 9, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "9cf04fab-d24d-4e11-b149-99f6f4d40e74",
+  "amount" : -11.59,
+  "date" : [ 2024, 9, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "000d354f-3a73-4d46-8610-2e0478918ce3",
+  "amount" : -16.55,
+  "date" : [ 2024, 9, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "15e5e7c2-2018-43dc-8e10-3055dd74b21f",
+  "amount" : -14.55,
+  "date" : [ 2024, 9, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "7ab276ff-c1a2-43fd-803d-f4bbc60981ce",
+  "amount" : -132.21,
+  "date" : [ 2024, 9, 1 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "f76c5ffb-cda4-41c7-a6d7-ac7772c41647",
+  "amount" : -248.4,
+  "date" : [ 2024, 9, 3 ],
+  "regular" : false,
+  "category" : "Clothes",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "937f944e-cb60-44b8-97b3-19375736386e",
+  "amount" : -49.93,
+  "date" : [ 2024, 9, 1 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "e77fc2bb-3718-4707-bdec-1680f97ac31f",
+  "amount" : -800.0,
+  "date" : [ 2024, 10, 31 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "c80be24c-677c-43b1-a720-8cb33b8d0ea2",
+  "amount" : -50.0,
+  "date" : [ 2024, 10, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "1dc2f840-c49d-41a5-add9-a7fa8a01d109",
+  "amount" : -15.0,
+  "date" : [ 2024, 10, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "d832c678-4c0e-45a1-8b2e-f0e7dc3f19ae",
+  "amount" : -100.0,
+  "date" : [ 2024, 10, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "736f5693-e84f-405f-815c-ed53dd53f70d",
+  "amount" : -40.0,
+  "date" : [ 2024, 10, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "20426bbb-0fcd-48d5-b74b-e05b4dcf31b8",
+  "amount" : -14.41,
+  "date" : [ 2024, 10, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "027ca2b8-fef1-40c8-b810-b2d8fc8c1e05",
+  "amount" : -11.42,
+  "date" : [ 2024, 10, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "6f70b920-c72f-44eb-bf01-f36d46855025",
+  "amount" : -7.63,
+  "date" : [ 2024, 10, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a4352a38-8a1c-4871-beb5-aee8c1a78eb6",
+  "amount" : -6.62,
+  "date" : [ 2024, 10, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b4de0bb2-377b-47df-963c-b111d8cca714",
+  "amount" : -15.22,
+  "date" : [ 2024, 10, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "51e0444f-728b-4064-8390-616b16ca69fd",
+  "amount" : -8.56,
+  "date" : [ 2024, 10, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "244ebbf7-ce2c-4d5f-ac1f-9791fa498e6b",
+  "amount" : -17.59,
+  "date" : [ 2024, 10, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "320a6f4b-3939-49ee-9649-e49bf0d5fb9f",
+  "amount" : -16.81,
+  "date" : [ 2024, 10, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "25039864-4514-4dcc-93d1-4eb231af7554",
+  "amount" : -15.32,
+  "date" : [ 2024, 10, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "afbbe3f7-fc9e-4d52-a513-e3a169b39e0c",
+  "amount" : -8.89,
+  "date" : [ 2024, 10, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a1d55f7b-fe88-4bcb-81d3-121bfd8f2a58",
+  "amount" : -7.87,
+  "date" : [ 2024, 10, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "3e5db4fe-9af8-4b23-b021-288ea4210c6c",
+  "amount" : -12.79,
+  "date" : [ 2024, 10, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5412007d-ddbc-4886-8995-f442230cebc0",
+  "amount" : -5.34,
+  "date" : [ 2024, 10, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "14a18036-19b8-481d-9f67-2881c1e87ba1",
+  "amount" : -11.85,
+  "date" : [ 2024, 10, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "56068c98-3b2d-4e37-9be0-928b4afd78ad",
+  "amount" : -5.59,
+  "date" : [ 2024, 10, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0fb66e2e-d15f-4073-8eab-cb2302c8bfdc",
+  "amount" : -10.59,
+  "date" : [ 2024, 10, 31 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "635ebb33-be3d-41e5-949b-262b478d1d31",
+  "amount" : -103.19,
+  "date" : [ 2024, 10, 12 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "f3f0c5b6-2bc2-43db-8820-151fa34c87bd",
+  "amount" : -93.21,
+  "date" : [ 2024, 10, 13 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "3d3f37ab-3220-4660-bd9b-c17228553965",
+  "amount" : -34.27,
+  "date" : [ 2024, 10, 11 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "d4108271-0364-4e5e-a395-6b32de354a33",
+  "amount" : -800.0,
+  "date" : [ 2024, 11, 30 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "b4d75c6a-db7d-4501-81a7-f0e84c45f650",
+  "amount" : -50.0,
+  "date" : [ 2024, 11, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "cc8174bd-17d6-4d91-acb3-6dec1d40cac7",
+  "amount" : -15.0,
+  "date" : [ 2024, 11, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "ef3d1b02-6432-4821-87d4-4bb277f80758",
+  "amount" : -100.0,
+  "date" : [ 2024, 11, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "1b9929b6-c1c2-4a67-a674-c8eaffc0c4bd",
+  "amount" : -40.0,
+  "date" : [ 2024, 11, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "edcff651-799e-4e38-ab22-62ee60af8779",
+  "amount" : -13.92,
+  "date" : [ 2024, 11, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "e2207e50-6a21-4747-b190-333676276c01",
+  "amount" : -19.75,
+  "date" : [ 2024, 11, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "46060fbd-8faf-4651-b88b-976b21a9b4d6",
+  "amount" : -7.64,
+  "date" : [ 2024, 11, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "879c207b-c154-4a22-841d-66a98d49dd65",
+  "amount" : -11.95,
+  "date" : [ 2024, 11, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a8ac90e4-22fc-4f3c-a6bb-02c1d6279f78",
+  "amount" : -6.49,
+  "date" : [ 2024, 11, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "8903fa26-f1de-42e5-9d38-836b236fe673",
+  "amount" : -8.41,
+  "date" : [ 2024, 11, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1388bad4-5296-4de3-8321-22858c0f0bc5",
+  "amount" : -5.4,
+  "date" : [ 2024, 11, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "29bac2f1-ef01-44a9-b3a9-56451e0d4932",
+  "amount" : -5.81,
+  "date" : [ 2024, 11, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5a32a354-22dd-40c6-9c91-3ccc180834d6",
+  "amount" : -16.2,
+  "date" : [ 2024, 11, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "98fd7f6b-2412-44af-8f41-3772b305705d",
+  "amount" : -7.91,
+  "date" : [ 2024, 11, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b0ec9fd9-03d0-4912-aac5-43d09c153334",
+  "amount" : -13.58,
+  "date" : [ 2024, 11, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d1a7c652-66b0-41d9-92a8-b514d40bf858",
+  "amount" : -7.18,
+  "date" : [ 2024, 11, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "dc8bfec5-bc72-44f7-896c-419860d3bef1",
+  "amount" : -8.41,
+  "date" : [ 2024, 11, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "05641572-50c1-475d-912b-12a37953bb44",
+  "amount" : -12.39,
+  "date" : [ 2024, 11, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "538da178-c3ae-4b47-9474-8928f6237216",
+  "amount" : -16.69,
+  "date" : [ 2024, 11, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "54255755-be22-4d77-899e-5065017df4f9",
+  "amount" : -82.84,
+  "date" : [ 2024, 11, 1 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "d3f1a68f-3b07-45e4-9ff6-062406635a3c",
+  "amount" : -204.3,
+  "date" : [ 2024, 11, 3 ],
+  "regular" : false,
+  "category" : "Gadgets",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "f7830482-2e86-4fbf-af8a-2e90d8a1e488",
+  "amount" : -73.13,
+  "date" : [ 2024, 11, 12 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "84d2a320-f6d8-45d9-a373-b962eb1b3600",
+  "amount" : -800.0,
+  "date" : [ 2024, 12, 31 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "a24e54ab-48d8-4a69-b7dd-4d19503998e6",
+  "amount" : -50.0,
+  "date" : [ 2024, 12, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "61165012-7b8c-4938-aa4d-07bb8bf6a64b",
+  "amount" : -15.0,
+  "date" : [ 2024, 12, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "faa7b13e-3fe8-4165-a9c0-ac400734f98e",
+  "amount" : -100.0,
+  "date" : [ 2024, 12, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "e4b08fe2-13b2-4b26-8235-622f151b9092",
+  "amount" : -40.0,
+  "date" : [ 2024, 12, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "ee7e0ee2-a4c7-464c-b950-46cae14bbd5f",
+  "amount" : -13.62,
+  "date" : [ 2024, 12, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "641414b2-502c-4b11-a301-b076bb0c30fc",
+  "amount" : -11.12,
+  "date" : [ 2024, 12, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b2fec695-4f35-45b2-8c73-d74a4f685bc9",
+  "amount" : -16.82,
+  "date" : [ 2024, 12, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "998cc4ae-5376-4d7b-b99b-bf9120811539",
+  "amount" : -19.58,
+  "date" : [ 2024, 12, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "40454d77-c584-406b-8ea9-0f8e52df4542",
+  "amount" : -5.77,
+  "date" : [ 2024, 12, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1fea9801-735a-4ee3-9620-d5ca6a6449e4",
+  "amount" : -12.43,
+  "date" : [ 2024, 12, 31 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "9d043566-5ce8-48ba-8d13-21a41e1e14de",
+  "amount" : -8.09,
+  "date" : [ 2024, 12, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "ce7c1c22-3dee-4524-a83b-e1188ebedf9b",
+  "amount" : -6.06,
+  "date" : [ 2024, 12, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "ef145577-bd98-4d62-a465-f4e9b20148a0",
+  "amount" : -9.4,
+  "date" : [ 2024, 12, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "3ac7024b-3f56-412b-a392-c65fb90c7fce",
+  "amount" : -10.11,
+  "date" : [ 2024, 12, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "de6cf60c-cd87-44a6-b013-ed141fbe358e",
+  "amount" : -8.3,
+  "date" : [ 2024, 12, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5a02e1b5-5c60-435d-aad1-fa4f581e32e5",
+  "amount" : -5.55,
+  "date" : [ 2024, 12, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "af823268-b5ca-44d4-b7cd-5463e171e738",
+  "amount" : -9.18,
+  "date" : [ 2024, 12, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "21586a24-43ad-42aa-b9b2-0a4b8c3531e1",
+  "amount" : -18.45,
+  "date" : [ 2024, 12, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "47461acf-41bc-49b3-86f5-c867512809af",
+  "amount" : -15.9,
+  "date" : [ 2024, 12, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5b1535d5-900c-4757-b5f4-e2fa0f5dd3a7",
+  "amount" : -9.4,
+  "date" : [ 2024, 12, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "e5b79161-2fbc-4af7-bf36-4d67c877c6e6",
+  "amount" : -53.64,
+  "date" : [ 2024, 12, 22 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "769ebc7e-5c7d-486d-b2a3-8461c4290952",
+  "amount" : -115.86,
+  "date" : [ 2024, 12, 30 ],
+  "regular" : false,
+  "category" : "Health",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "0b2c6582-ade6-484a-a675-94ae249ec04f",
+  "amount" : -37.67,
+  "date" : [ 2024, 12, 7 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "f07f5395-e40a-4a6c-843c-539a12eae6c7",
+  "amount" : -800.0,
+  "date" : [ 2025, 1, 31 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "c0d40fe5-396a-496b-b20b-3d7fc3475543",
+  "amount" : -50.0,
+  "date" : [ 2025, 1, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "d07f5b84-6e52-460c-8a46-547ac9fdd6e7",
+  "amount" : -15.0,
+  "date" : [ 2025, 1, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "c82aca06-f638-4bab-aaeb-10c5f0265b43",
+  "amount" : -100.0,
+  "date" : [ 2025, 1, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "ecb05296-675e-464a-9299-624fa987f948",
+  "amount" : -40.0,
+  "date" : [ 2025, 1, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "433740e3-7a86-45ce-be27-8fa76acac633",
+  "amount" : -6.43,
+  "date" : [ 2025, 1, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d443b63e-a693-4106-903c-0f4a103176d8",
+  "amount" : -11.09,
+  "date" : [ 2025, 1, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "14b6cba9-bcc5-4a93-a466-76307297bc31",
+  "amount" : -10.88,
+  "date" : [ 2025, 1, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "3ceaf2ec-510f-41e7-a4df-1b29580f45e2",
+  "amount" : -6.5,
+  "date" : [ 2025, 1, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1246455d-8568-412d-9cbb-019434a63f29",
+  "amount" : -10.5,
+  "date" : [ 2025, 1, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "f841db3b-ebf1-4c0e-bd84-29adb8adc31a",
+  "amount" : -19.0,
+  "date" : [ 2025, 1, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "3784cf5f-e8e8-4495-9ff3-bd5677e645f8",
+  "amount" : -17.48,
+  "date" : [ 2025, 1, 31 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1b316a52-27bb-4027-8a5e-11bf54fa8c67",
+  "amount" : -13.96,
+  "date" : [ 2025, 1, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "db972f4a-d5b8-493a-8b7c-d14cdb0cbec2",
+  "amount" : -15.21,
+  "date" : [ 2025, 1, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "76de0f15-37fd-4180-8dbb-24a31549897e",
+  "amount" : -18.46,
+  "date" : [ 2025, 1, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "128fd59b-8625-4745-b9ff-0404cb4c8a24",
+  "amount" : -15.28,
+  "date" : [ 2025, 1, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "29463027-c2fa-40e6-9fe1-63504614b996",
+  "amount" : -17.83,
+  "date" : [ 2025, 1, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "12287117-9870-4a5e-a460-0ea8c8188656",
+  "amount" : -17.92,
+  "date" : [ 2025, 1, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "83486467-b7c1-457d-b2ca-b3cf3113a36e",
+  "amount" : -17.11,
+  "date" : [ 2025, 1, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b9702819-7c34-4d7a-b7f7-6856c1307911",
+  "amount" : -9.87,
+  "date" : [ 2025, 1, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "19293c8c-2650-43a9-bb71-ba5f0c9778ab",
+  "amount" : -16.52,
+  "date" : [ 2025, 1, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "112185be-847e-4f96-b2f5-356f99979e57",
+  "amount" : -73.46,
+  "date" : [ 2025, 1, 21 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "0a26572d-1876-484b-956c-97f7c2edb5f5",
+  "amount" : -52.54,
+  "date" : [ 2025, 1, 18 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "156f01e2-532a-4beb-954c-42590eceba27",
+  "amount" : -800.0,
+  "date" : [ 2025, 2, 28 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "9401a498-8891-428a-8d22-88b8fefff462",
+  "amount" : -50.0,
+  "date" : [ 2025, 2, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "94960fd9-87e6-4bbb-acb2-de967042f664",
+  "amount" : -15.0,
+  "date" : [ 2025, 2, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "db731f19-0305-4112-8aa7-4c0ca9882582",
+  "amount" : -100.0,
+  "date" : [ 2025, 2, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "a1095863-6fa7-4b41-975d-cc3f7b91eaa3",
+  "amount" : -40.0,
+  "date" : [ 2025, 2, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "d4ec4164-bc69-494b-8454-a3668244bd5e",
+  "amount" : -15.59,
+  "date" : [ 2025, 2, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "4c91f17a-ad80-47f3-b54f-69d363bc9dd0",
+  "amount" : -8.9,
+  "date" : [ 2025, 2, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "f5dbda19-ecaf-4f2e-ac29-12bad10b2fd4",
+  "amount" : -13.0,
+  "date" : [ 2025, 2, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "85b35cbe-6b26-46c8-b94c-d51b7ce2ef2f",
+  "amount" : -10.49,
+  "date" : [ 2025, 2, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "97125390-4ac6-4ccb-b725-61416102ccab",
+  "amount" : -16.86,
+  "date" : [ 2025, 2, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5fca4a95-d7b4-481e-941f-77cf7f0e7340",
+  "amount" : -14.32,
+  "date" : [ 2025, 2, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a4fc4da4-37fb-4cda-91fd-69dc8b091389",
+  "amount" : -17.22,
+  "date" : [ 2025, 2, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5c7f42ac-b88d-40d4-82d2-2b8d9617a6ac",
+  "amount" : -9.05,
+  "date" : [ 2025, 2, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "465b1e20-8701-4c06-8b9f-c490213f6d28",
+  "amount" : -15.48,
+  "date" : [ 2025, 2, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "9e1a2c5d-de89-4966-80f9-87bf97a2a06e",
+  "amount" : -16.4,
+  "date" : [ 2025, 2, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "ddfcc2fb-366d-46fd-8fc1-a0eff2c457a8",
+  "amount" : -7.19,
+  "date" : [ 2025, 2, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a3705327-da57-4cc5-b937-1f564805ef56",
+  "amount" : -17.29,
+  "date" : [ 2025, 2, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d92667bd-fde6-4040-a65d-3f8fef6c66aa",
+  "amount" : -5.61,
+  "date" : [ 2025, 2, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5225ccf4-913e-4419-a3b1-575d3f32d27f",
+  "amount" : -9.63,
+  "date" : [ 2025, 2, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a81f69d7-578d-469c-b9a1-a94e44651d91",
+  "amount" : -145.6,
+  "date" : [ 2025, 2, 23 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "08a6a317-93bd-412d-98de-1d14466b4a67",
+  "amount" : -134.36,
+  "date" : [ 2025, 2, 21 ],
+  "regular" : false,
+  "category" : "Health",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "96fd808f-e947-4d1b-89aa-769f6232ba1e",
+  "amount" : -30.62,
+  "date" : [ 2025, 2, 4 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "626a5564-7849-40d5-b61d-6099be154473",
+  "amount" : -169.83,
+  "date" : [ 2025, 2, 18 ],
+  "regular" : false,
+  "category" : "Clothes",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "3210ba75-292b-44e6-a5a0-eab18a57aa36",
+  "amount" : -42.5,
+  "date" : [ 2025, 2, 6 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "cd1768f7-455f-4dbe-93da-fef7ba19b890",
+  "amount" : -800.0,
+  "date" : [ 2025, 3, 31 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "1471c9e2-4fa4-40f1-a1dd-518002e4a50e",
+  "amount" : -50.0,
+  "date" : [ 2025, 3, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "ef28e88f-36ba-4dd2-bddf-b0f24f391fb5",
+  "amount" : -15.0,
+  "date" : [ 2025, 3, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "9de17d15-14e7-4c04-a203-ba74fa6320c0",
+  "amount" : -100.0,
+  "date" : [ 2025, 3, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "10be0886-4bce-42ca-89c7-00d791320cf4",
+  "amount" : -40.0,
+  "date" : [ 2025, 3, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "63c40ba9-4977-4689-8a40-ef89ac7a6572",
+  "amount" : -10.05,
+  "date" : [ 2025, 3, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "8351fb71-bffe-479e-9161-7720fe503bd3",
+  "amount" : -16.97,
+  "date" : [ 2025, 3, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "9e2c9d72-cf0e-4c1c-92eb-01c2c049a691",
+  "amount" : -15.03,
+  "date" : [ 2025, 3, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "524c265b-96c4-4d8d-a856-b5e30fd94a3b",
+  "amount" : -16.35,
+  "date" : [ 2025, 3, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "609f2e5d-3f8f-41aa-96e9-9cc5068c8bff",
+  "amount" : -11.36,
+  "date" : [ 2025, 3, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a42a1503-95c2-482c-8ab6-f0064e2df366",
+  "amount" : -11.9,
+  "date" : [ 2025, 3, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5e558d63-a3ca-4d12-8fda-57db49addafb",
+  "amount" : -14.65,
+  "date" : [ 2025, 3, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "4d0db25b-59e0-4919-b8dc-6f281027d023",
+  "amount" : -18.99,
+  "date" : [ 2025, 3, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "e29a1595-35a4-42f7-b7cf-4f9ebe091e07",
+  "amount" : -11.47,
+  "date" : [ 2025, 3, 31 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d400f8ce-1d07-4185-85bc-0c579b48ca66",
+  "amount" : -18.94,
+  "date" : [ 2025, 3, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "061440b8-aa37-4a16-b971-f68172df8cf2",
+  "amount" : -19.55,
+  "date" : [ 2025, 3, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "dd93ea83-0a8d-4431-b808-0011b3915f13",
+  "amount" : -19.48,
+  "date" : [ 2025, 3, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "38af27f1-4471-46ba-a663-0ab5f79194f9",
+  "amount" : -17.16,
+  "date" : [ 2025, 3, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "684dc06f-252b-441c-9ad9-f9fc96f34eed",
+  "amount" : -17.34,
+  "date" : [ 2025, 3, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "c7847ede-e420-48b9-9eed-7587a5e53e02",
+  "amount" : -14.76,
+  "date" : [ 2025, 3, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "59516485-e170-4883-8443-a6a4f5b64ac8",
+  "amount" : -14.87,
+  "date" : [ 2025, 3, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "6c06317a-2710-4bf0-9819-051f22336b09",
+  "amount" : -69.21,
+  "date" : [ 2025, 3, 10 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "9af85f32-8e37-4944-80a5-1d0f7b9851a3",
+  "amount" : -78.4,
+  "date" : [ 2025, 3, 17 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "08951b8e-4e09-40a2-a8d5-b40f111ac104",
+  "amount" : -161.25,
+  "date" : [ 2025, 3, 26 ],
+  "regular" : false,
+  "category" : "Clothes",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "2cbf02c3-ceee-42c4-be47-8faf6b25fb3d",
+  "amount" : -42.15,
+  "date" : [ 2025, 3, 1 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "03c0e643-4ee4-407a-a39b-7f08bfef7ed5",
+  "amount" : -800.0,
+  "date" : [ 2025, 4, 30 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "7a393b0f-f136-42f5-91b4-37bdffc753cf",
+  "amount" : -50.0,
+  "date" : [ 2025, 4, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "8d5c5f00-a8a3-4dbe-8c98-24423769ea60",
+  "amount" : -15.0,
+  "date" : [ 2025, 4, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "e6d9cf2d-a919-401d-bef9-3951efa729ff",
+  "amount" : -100.0,
+  "date" : [ 2025, 4, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "8723f2e5-3c4c-49c1-bf9a-6b1a07657f44",
+  "amount" : -40.0,
+  "date" : [ 2025, 4, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "890d5390-8c33-4e14-b3ca-b479e66284f0",
+  "amount" : -19.31,
+  "date" : [ 2025, 4, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "43788afa-2f33-43d7-8399-fc8ddf500949",
+  "amount" : -5.95,
+  "date" : [ 2025, 4, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "2aadcaf3-6b55-46bd-abeb-a4ce568c0158",
+  "amount" : -8.5,
+  "date" : [ 2025, 4, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "96afdd7b-ca91-48fa-ab7f-1ca90750687d",
+  "amount" : -13.52,
+  "date" : [ 2025, 4, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "56a9338b-554e-469d-b45e-5ae292f9e9bb",
+  "amount" : -10.42,
+  "date" : [ 2025, 4, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "e7eae4e1-cd6d-4373-ab07-ca0ced3bee18",
+  "amount" : -9.97,
+  "date" : [ 2025, 4, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "3f82ff2f-22e1-4954-9e7e-ba8d5891b175",
+  "amount" : -15.15,
+  "date" : [ 2025, 4, 5 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "13c4a794-0c59-47d4-8747-1e92b5ccd17a",
+  "amount" : -19.13,
+  "date" : [ 2025, 4, 1 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "6d967aa3-b0ba-47bc-aa7a-50e13e440da4",
+  "amount" : -7.79,
+  "date" : [ 2025, 4, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1f8d769b-3033-40ed-9e66-068fb93bedb7",
+  "amount" : -11.56,
+  "date" : [ 2025, 4, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "85737e8c-7ff5-4389-b7ea-5137cc59942a",
+  "amount" : -17.56,
+  "date" : [ 2025, 4, 21 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "672647d9-ee1b-4310-94a5-5811c7e5eeeb",
+  "amount" : -15.09,
+  "date" : [ 2025, 4, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5d13565a-0fe4-48dc-a6d1-90126a841064",
+  "amount" : -7.05,
+  "date" : [ 2025, 4, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0ae6c487-bb0f-4ee0-bbb1-b7b71593fd0d",
+  "amount" : -15.91,
+  "date" : [ 2025, 4, 19 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "5cf8fae1-6328-4d68-8b42-60ecf824818e",
+  "amount" : -6.57,
+  "date" : [ 2025, 4, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "3deac7f0-4a12-433d-ba8e-9894beaedb90",
+  "amount" : -107.17,
+  "date" : [ 2025, 4, 27 ],
+  "regular" : true,
+  "category" : "Household items",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "4ca0ebb4-6134-4daa-a65f-3859318f795b",
+  "amount" : -81.92,
+  "date" : [ 2025, 4, 1 ],
+  "regular" : false,
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "3711482e-ced6-4819-8f65-202789563e4d",
+  "amount" : -68.07,
+  "date" : [ 2025, 4, 27 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
+}, {
+  "id" : "6b959a42-475f-45b1-816b-d858a84e1e72",
+  "amount" : -800.0,
+  "date" : [ 2025, 5, 31 ],
+  "regular" : true,
+  "category" : "Rent",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "6043c235-f86e-4b50-b5d9-ceac982f43fd",
+  "amount" : -50.0,
+  "date" : [ 2025, 5, 1 ],
+  "regular" : true,
+  "category" : "Internet",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "51108913-55b8-461b-ab4b-ca481f964a11",
+  "amount" : -15.0,
+  "date" : [ 2025, 5, 1 ],
+  "regular" : true,
+  "category" : "Mobile",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "21c8505f-f0a5-4fef-bdcf-78e6bc9e0296",
+  "amount" : -100.0,
+  "date" : [ 2025, 5, 1 ],
+  "regular" : true,
+  "category" : "Insurance",
+  "chargedFrom" : "Sparkasse"
+}, {
+  "id" : "5382f4e5-4bab-49ec-a770-a13f583b3045",
+  "amount" : -40.0,
+  "date" : [ 2025, 5, 1 ],
+  "regular" : true,
+  "category" : "Subscriptions",
+  "chargedFrom" : "Revolut"
+}, {
+  "id" : "9bd9598d-59c3-4468-aa29-e66542ae9566",
+  "amount" : -9.82,
+  "date" : [ 2025, 5, 9 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "aeb03fa8-84fa-4409-8981-9095ce107608",
+  "amount" : -5.5,
+  "date" : [ 2025, 5, 29 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d7c750a7-9f5f-4270-b733-4417d3cc368b",
+  "amount" : -6.69,
+  "date" : [ 2025, 5, 15 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "36e7800f-503d-41cb-9218-258ddeed4ab5",
+  "amount" : -9.56,
+  "date" : [ 2025, 5, 7 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "a3156aef-ea69-4099-9f2e-030d057dd708",
+  "amount" : -14.56,
+  "date" : [ 2025, 5, 23 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "fded0984-3ef1-4817-ba29-d37fd29f1a38",
+  "amount" : -8.19,
+  "date" : [ 2025, 5, 25 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1093f1d6-1f71-4743-ba58-107ea128b9ad",
+  "amount" : -13.7,
+  "date" : [ 2025, 5, 27 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "1d716068-0886-4c3d-a072-f8558ceb73d8",
+  "amount" : -5.96,
+  "date" : [ 2025, 5, 13 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "d71e3f03-3349-40f3-a857-cdf8e9721ae6",
+  "amount" : -10.83,
+  "date" : [ 2025, 5, 3 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "b92030cf-3a5c-4626-955a-925087723f56",
+  "amount" : -11.1,
   "date" : [ 2025, 5, 1 ],
   "regular" : true,
   "category" : "Food",
-  "chargedFrom" : "Cash"
+  "chargedFrom" : "Deutsche Bank"
 }, {
-  "id" : "3f15783a-2cd4-4bdb-a703-283574b3e925",
-  "amount" : -15.0,
-  "date" : [ 2025, 5, 10 ],
+  "id" : "df8bbe4d-888a-4add-a914-6b903efc70fc",
+  "amount" : -8.6,
+  "date" : [ 2025, 5, 21 ],
   "regular" : true,
-  "category" : "Clothes",
-  "chargedFrom" : "Cash"
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
 }, {
-  "id" : "07524627-df1e-4e27-8e8e-fd1d2da42302",
-  "amount" : -6.99,
-  "date" : [ 2025, 5, 1 ],
+  "id" : "f7abdec3-3e72-4986-a83d-c4f18a92f50d",
+  "amount" : -6.63,
+  "date" : [ 2025, 5, 19 ],
   "regular" : true,
-  "category" : "Subscription",
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "3fc63d5c-6014-4d0d-9737-0f84c9cde9b7",
+  "amount" : -10.79,
+  "date" : [ 2025, 5, 17 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "196593ae-9d67-4541-b780-8a2932c0069f",
+  "amount" : -19.04,
+  "date" : [ 2025, 5, 11 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "0ee3dbe1-cbe1-4905-be52-9250bc108f17",
+  "amount" : -15.4,
+  "date" : [ 2025, 5, 31 ],
+  "regular" : true,
+  "category" : "Food",
+  "chargedFrom" : "Deutsche Bank"
+}, {
+  "id" : "c3be7420-d99c-4a43-92c6-43862cf77c44",
+  "amount" : -132.23,
+  "date" : [ 2025, 5, 8 ],
+  "regular" : true,
+  "category" : "Household items",
   "chargedFrom" : "Revolut"
 }, {
-  "id" : "a0e35ed8-f434-4f74-80ec-391239a0eced",
-  "amount" : -900.0,
-  "date" : [ 2025, 5, 16 ],
+  "id" : "b96cfff6-9fad-47a9-ba9e-114bbccaa9c1",
+  "amount" : -54.75,
+  "date" : [ 2025, 5, 5 ],
   "regular" : false,
-  "category" : "Gadgets",
-  "chargedFrom" : "Sparkasse"
+  "category" : "Entertainment",
+  "chargedFrom" : "Revolut"
 }, {
-  "id" : "f3b15a15-c55a-47e9-bbcd-53ef549da30c",
-  "amount" : -14.0,
-  "date" : [ 2025, 5, 30 ],
-  "regular" : true,
-  "category" : "Household items",
-  "chargedFrom" : "Sparkasse"
-}, {
-  "id" : "92c94dcc-9943-4ffc-a787-60442574cedf",
-  "amount" : -23.0,
-  "date" : [ 2025, 5, 7 ],
-  "regular" : true,
-  "category" : "Household items",
-  "chargedFrom" : "Sparkasse"
+  "id" : "6aa6d481-0a3e-4e3e-a7dc-8f55b515fb1a",
+  "amount" : -55.1,
+  "date" : [ 2025, 5, 17 ],
+  "regular" : false,
+  "category" : "Other",
+  "chargedFrom" : "Cash"
 } ]

@@ -2,6 +2,7 @@
     -fx-font-family: "Montserrat";
     -fx-background-color: #ECECEC;
     -fx-background-color: #F8F9FA;
+    -input-hover-color: #4ecdc433;
 }
 
 .button {
@@ -43,7 +44,7 @@
 }
 
 .account-name-input:hover, .account-amount-input:hover, .category-name-input:hover {
-    -fx-background-color: #D6EFFD;
+    -fx-background-color: -input-hover-color;
     -fx-background-radius: 20px;
 }
 

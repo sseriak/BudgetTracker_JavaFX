@@ -2,14 +2,18 @@
     -fx-font-family: "Montserrat";
     -fx-background-color: #ECECEC;
     -fx-background-color: #F8F9FA;
+    -base-color: #556270;
+    -active-color: #99A5B0;
+    -base-hover-color: #CBD5E1;
+    -input-hover-color: #4ecdc433;
 }
 
 .button {
     -fx-background-color: transparent;
-    -fx-text-fill: #2E5F85;
+    -fx-text-fill: -base-color;
     -fx-border-radius: 20px;
     -fx-border-width: 1px;
-    -fx-border-color: #2E5F85;
+    -fx-border-color: -base-color;
     -fx-border-background: none;
     -fx-font-size: 12px;
     -fx-padding: 5px;
@@ -20,8 +24,9 @@
 
 .button:hover {
     -fx-background-color: #90CCF4;
+    -fx-background-color: -base-hover-color;
     -fx-background-radius: 20px;
-    -fx-text-fill: #2E5F85;
+    -fx-text-fill: -base-color;
 }
 
 .button-pick {
@@ -30,22 +35,20 @@
 }
 
 .button-yellow {
-    -fx-background-color: #F3D250;
-    -fx-background-color: #F6E27F;
-    -fx-background-color: #F9EFAF;
-    -fx-text-fill: #2E5F85;
+    -fx-background-color: #a3e6df;
+    -fx-text-fill: -base-color;
     -fx-font-weight: bold;
     -fx-border-radius: 20px;
     -fx-background-radius: 20px;
     -fx-border-width: 2px;
-    -fx-border-color: #2E5F85;
+    -fx-border-color: -base-color;
 }
 
 .button-yellow:hover {
     -fx-border-radius: 20px;
     -fx-background-radius: 20px;
     -fx-border-width: 2px;
-    -fx-background-color: #90CCF4;
+    -fx-background-color: -base-hover-color;
 }
 
 .button-transaction {
@@ -94,19 +97,19 @@
 }
 
 .expense-button-container {
-    -fx-border-color: transparent #2E5F85 transparent transparent; /* Только низ */
+    -fx-border-color: transparent -base-color transparent transparent; /* Только низ */
     -fx-border-width: 0 1 0 0; /* Толщина только снизу */
 }
 
 .date-button-container {
-    -fx-border-color: transparent transparent transparent #2E5F85; /* Только низ */
+    -fx-border-color: transparent transparent transparent -base-color; /* Только низ */
     -fx-border-width: 0 0 0 1; /* Толщина только снизу */
 }
 
 
 .is-active {
-    -fx-background-color: #75B4E0;
-    -fx-text-fill: #2E5F85;
+    -fx-background-color: -active-color;
+    -fx-text-fill: -base-color;
     -fx-font-weight: bold;
     -fx-border-width: 2px;
     -fx-background-radius: 25px;
@@ -116,9 +119,9 @@
 /* DatePicker design */
 .date-picker {
     -fx-background-color: transparent;
-    -fx-text-fill: #2E5F85;
+    -fx-text-fill: -base-color;
     -fx-border-color: transparent;
-    -fx-border-bottom-color: #2E5F85;
+    -fx-border-bottom-color: -base-color;
     -fx-border-radius: 20px;
     -fx-background-radius: 5;
     -fx-font-size: 12px;
@@ -128,15 +131,15 @@
 /* Текстовое поле внутри DatePicker */
 .date-picker .text-field {
     -fx-background-color: transparent;
-    -fx-text-fill: #2E5F85;
-    -fx-border-color: transparent transparent #2E5F85 transparent; /* Только низ */
+    -fx-text-fill: -base-color;
+    -fx-border-color: transparent transparent -base-color transparent; /* Только низ */
     -fx-border-width: 0 0 1 0; /* Толщина только снизу */
     -fx-border-radius: 20px;
     -fx-background-radius: 5;
 }
 
 .date-picker .text-field:hover {
-    -fx-background-color: #F9EFAF;
+    -fx-background-color: -input-hover-color;
     -fx-background-radius: 20px;
 }
 
@@ -146,16 +149,16 @@
     -fx-border-width: 0 0 1 0;
     -fx-border-radius: 20px;
     -fx-background-radius: 0 5 5 0;
-    -fx-border-color: #2E5F85;
+    -fx-border-color: -base-color;
 }
 
 .date-picker .arrow-button:hover {
-    -fx-background-color: #F9EFAF;
+    -fx-background-color: -input-hover-color;
         -fx-background-radius: 20px;
 }
 
 .date-picker .arrow-button .arrow {
-    -fx-background-color: #2E5F85;
+    -fx-background-color: -base-color;
 }
 
 /* Календарь-попап */
@@ -169,30 +172,31 @@
 /* Ячейки с датами */
 .date-picker-popup .calendar-grid .day-cell {
     -fx-background-color: white;
-    -fx-text-fill: #2E5F85;
+    -fx-text-fill: -base-color;
     -fx-border-color: transparent;
     -fx-alignment: center;
 }
 
 .date-picker-popup .calendar-grid .day-cell:hover {
-    -fx-background-color: #90CCF4;
+    -fx-background-color: -input-hover-color;
     -fx-background-radius: 20px;
     -fx-background-radius: 0px;
     -fx-border-radius: 20px;
     -fx-border-radius: 0px;
     -fx-border-width: 1px;
-    -fx-border-color: #2E5F85;
+    -fx-border-width: 0px;
+    -fx-border-color: -base-color;
 }
 
 .date-picker-popup .calendar-grid .day-cell:selected {
-    -fx-background-color: #90CCF4;
+    -fx-background-color: -input-hover-color;
     -fx-text-fill: white;
 }
 
 /* Навигационные кнопки (месяц/год) */
 .date-picker-popup .month-year-pane {
     -fx-background-color: white;
-    -fx-text-fill: #2E5F85;
+    -fx-text-fill: -base-color;
 }
 
 .date-picker-popup .spinner .button {
@@ -207,10 +211,10 @@
 }
 
 .date-picker-popup .spinner .button:hover {
-    -fx-background-color: #90CCF4;
+    -fx-background-color: -input-hover-color;
     -fx-background-radius: 20px;
     -fx-border-width: 1;
-    -fx-border-color: #2E5F85;
+    -fx-border-color: -base-color;
 }
 
 
@@ -274,15 +278,15 @@
     -fx-pref-width: 80px;
     -fx-pref-height: 25px;
     -fx-background-color: transparent;
-    -fx-text-fill: #2E5F85;
-    -fx-border-color: transparent transparent #2E5F85 transparent; /* Только низ */
+    -fx-text-fill: -base-color;
+    -fx-border-color: transparent transparent -base-color transparent; /* Только низ */
     -fx-border-width: 0 0 1 0; /* Толщина только снизу */
     -fx-border-radius: 20px;
     -fx-background-radius: 5;
 }
 
 .income-amount-input:hover, .expense-amount-input:hover {
-    -fx-background-color: #D6EFFD;
+    -fx-background-color: -input-hover-color;
     -fx-background-radius: 20px;
 }
 
@@ -296,15 +300,15 @@
     -fx-pref-width: 150px;
     -fx-pref-height: 25px;
     -fx-background-color: transparent;
-    -fx-text-fill: #2E5F85;
-    -fx-border-color: transparent transparent #2E5F85 transparent; /* Только низ */
+    -fx-text-fill: -base-color;
+    -fx-border-color: transparent transparent -base-color transparent; /* Только низ */
     -fx-border-width: 0 0 1 0; /* Толщина только снизу */
     -fx-border-radius: 20px;
     -fx-background-radius: 5;
 }
 
 .income-choice-box:hover, .deposit-choice-box:hover {
-    -fx-background-color: #D6EFFD;
+    -fx-background-color: -input-hover-color;
     -fx-background-radius: 20px;
 }
 
@@ -313,15 +317,15 @@
     -fx-pref-width: 110px;
     -fx-pref-height: 25px;
     -fx-background-color: transparent;
-    -fx-text-fill: #556270;
-    -fx-border-color: transparent transparent #2E5F85 transparent; /* Только низ */
+    -fx-text-fill: -base-color;
+    -fx-border-color: transparent transparent -base-color transparent; /* Только низ */
     -fx-border-width: 0 0 1 0; /* Толщина только снизу */
     -fx-border-radius: 20px;
     -fx-background-radius: 5;
 }
 
 .deposit-choice-box .button:hover {
-    -fx-background-color: #D6EFFD;
+    -fx-background-color: -input-hover-color;
 }
 
 .context-menu {
@@ -334,18 +338,18 @@
 }
 
 .menu-item:hover {
-    -fx-background-color: #556270;
+    -fx-background-color: -base-color;
 }
 
 .menu-item:hover .label {
-    -fx-background-color: #556270;
+    -fx-background-color: -base-color;
     -fx-text-fill: #ffffff;
 }
 
 
 .transaction-container .label {
     -fx-font-size: 12px;
-    -fx-text-fill: #2E5F85;
+    -fx-text-fill: -base-color;
 }
 
 .income-amount-label {
@@ -401,8 +405,8 @@
     -fx-pref-width: 80px;
     -fx-pref-height: 25px;
     -fx-background-color: transparent;
-    -fx-text-fill: #2E5F85;
-    -fx-border-color: transparent transparent #2E5F85 transparent; /* Только низ */
+    -fx-text-fill: -base-color;
+    -fx-border-color: transparent transparent -base-color transparent; /* Только низ */
     -fx-border-width: 0 0 1 0; /* Толщина только снизу */
     -fx-border-radius: 20px;
     -fx-background-radius: 5;
@@ -418,15 +422,15 @@
     -fx-font-size: 12px;
     -fx-pref-height: 25px;
     -fx-background-color: transparent;
-    -fx-text-fill: #2E5F85;
-    -fx-border-color: transparent transparent #2E5F85 transparent; /* Только низ */
+    -fx-text-fill: -base-color;
+    -fx-border-color: transparent transparent -base-color transparent; /* Только низ */
     -fx-border-width: 0 0 1 0; /* Толщина только снизу */
     -fx-border-radius: 20px;
     -fx-background-radius: 5;
 }
 
 .expense-regularity-choice-box:hover, .expense-category-choice-box:hover, .expense-charged-choice-box:hover {
-    -fx-background-color: #D6EFFD;
+    -fx-background-color: -input-hover-color;
     -fx-background-radius: 20px;
 }
 
@@ -446,7 +450,7 @@
 }
 
 .chart-name-label, .account-list-header {
-    -fx-text-fill: #556270;
+    -fx-text-fill: -base-color;
     -fx-font-size: 13pt;
 }
 
@@ -455,38 +459,40 @@
 }
 
 .legend-container {
-    -fx-pref-width: 150px;
-    -fx-border-color: transparent #556270 transparent transparent;
+    -fx-pref-width: 170px;
+    -fx-border-color: transparent -base-color transparent transparent;
     -fx-border-width: 0 2 0 0;
 }
 
-.legend-label {
-    -fx-text-fill: #556270;
+.legend-container .legend-label {
+    -fx-text-fill: -base-color;
     -fx-font-size: 8pt;
     -fx-font-weight: bold;
 }
 
 .account-name-label {
-    -fx-text-fill: #556270;
-    -fx-font-size: 11pt;
+    -fx-min-width: 90px;
+    -fx-text-fill: -base-color;
+    -fx-font-size: 10pt;
 }
 
 .account-amount-label {
-    -fx-text-fill: #556270;
+    -fx-text-fill: -base-color;
     -fx-font-size: 9pt;
     -fx-font-weight: bold;
     -fx-padding: 0 0 0 5
 }
 
 .account-bar {
-    -fx-background-color: rgba(78, 205, 196, 0.2);
+    -fx-background-color: #4ecdc433;
     -fx-background-radius: 5;
 }
 
 .total-label-name {
+    -fx-min-width: 95px;
     -fx-min-height: 22px;
-    -fx-text-fill: #556270;
-    -fx-font-size: 11pt;
+    -fx-text-fill: -base-color;
+    -fx-font-size: 10pt;
     -fx-font-weight: bold;
 }
 
@@ -501,9 +507,57 @@
 }
 
 /* YEAR CHART */
+.prev-year-button, .next-year-button {
+    -fx-font-family: "Menlo";
+    -fx-pref-width: 26px;
+    -fx-max-height: 24px;
+    -fx-border-radius: 20;
+    -fx-border-width: 0px;
+    -fx-background-radius: 20;
+    -fx-font-size: 9pt;
+    -fx-text-fill: white;
+    -fx-alignment: center;
+    -fx-background-color: -base-color;
+    -fx-padding: 0 1 1 0;
+}
+
+.prev-year-button:hover, .next-year-button:hover {
+    -fx-background-radius: 50%;
+    -fx-background-color: #CBD5E1;
+    -fx-text-fill: -base-color;
+}
 
 .year-chart-container {
-    -fx-min-height: 230px;
-    -fx-max-height: 230px;
+    -fx-padding: 5 0 10 0;
+    -fx-min-height: 250px;
+    -fx-max-height: 250px;
     -fx-min-width: 680px;
+    -fx-background-color: #FFFFFF;
+    -fx-effect: innershadow(gaussian, rgba(0, 0, 0, 0.15), 4, 0, 0, 1);
+}
+
+.custom-bar-chart-label, .custom-bar-chart-month-label, .custom-bar-chart-total-label, .legend-label {
+    -fx-text-fill: -base-color;
+    -fx-font-weight: bold;
+    -fx-font-size: 9pt;
+}
+
+.custom-bar-chart-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 7pt;
+}
+
+.year-label {
+    -fx-text-fill: -base-color;
+    -fx-font-weight: bold;
+    -fx-font-size: 12pt;
+}
+
+.custom-bar-chart-month-label {
+}
+
+.custom-bar-chart-total-label {
+}
+
+.legend-label {
 }

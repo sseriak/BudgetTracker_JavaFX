@@ -2,6 +2,7 @@ package org.example.budgettracker;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.stream.Collectors;
 
 public class DataFilterManager {
@@ -58,6 +59,7 @@ public class DataFilterManager {
                     }
                     return false;
                 })
+                .sorted(Comparator.comparing(Transaction::getDate).reversed())
                 .collect(Collectors.toCollection(ArrayList::new));
     }
 

@@ -92,6 +92,9 @@ public class MainSceneController {
             for (Button btn : dateButtons) {
                 btn.setDisable(false);
             }
+            fromDatePicker.setDisable(false);
+            toDatePicker.setDisable(false);
+            pickDateButton.setDisable(false);
 
         } else {
             viewContainer.getChildren().clear();
@@ -101,6 +104,9 @@ public class MainSceneController {
             for (Button btn : dateButtons) {
                 btn.setDisable(true);
             }
+            fromDatePicker.setDisable(true);
+            toDatePicker.setDisable(true);
+            pickDateButton.setDisable(true);
         }
     }
 
@@ -109,7 +115,7 @@ public class MainSceneController {
         ArrayList<Transaction> expenses =  dataFilterManager.getFilteredTransactions();
         chartContainer.getChildren().clear();
         chartContainer.getChildren().add(createExpensesChart(expenses));
-        chartContainer.setAlignment(Pos.TOP_LEFT);
+        chartContainer.setAlignment(Pos.CENTER_LEFT);
     }
 
     private void renderAccountList() {
@@ -138,39 +144,43 @@ public class MainSceneController {
         Button prevYearButton = new Button("<");
         prevYearButton.getStyleClass().add("prev-year-button");
         Button nextYearButton = new Button(">");
+        if (currentYear == LocalDate.now().getYear()) nextYearButton.setDisable(true);
         nextYearButton.getStyleClass().add("next-year-button");
         Label currentYearLabel = new Label(String.valueOf(currentYear));
+        currentYearLabel.getStyleClass().add("year-label");
         HBox header = new HBox(prevYearButton, currentYearLabel, nextYearButton);
         HBox.setMargin(prevYearButton, new Insets(0,10,0,0));
         HBox.setMargin(currentYearLabel, new Insets(0,10,0,0));
         header.setAlignment(Pos.CENTER);
         header.setPrefHeight(25);
         header.getStyleClass().add("year-chart-header");
-        VBox.setMargin(header, new Insets(10,0,20,0));
+        VBox.setMargin(header, new Insets(10,0,10,0));
         HBox chartContainer = new HBox();
-        chartContainer.setAlignment(Pos.BOTTOM_CENTER);
+        chartContainer.setAlignment(Pos.TOP_CENTER);
         chartContainer.getStyleClass().add("year-chart-container");
         loadExpenses();
-        Color colorIrregular = Color.ORANGE;
-        Color colorRegular = Color.GREEN;
+        Color colorIrregular = Color.web("#F45C5C");
+        Color colorRegular = Color.web("#556270");
         customBarChartRenderer.drawChart(chartContainer, expenses, currentYear, colorIrregular, colorRegular);
-        HBox chartLegend = customBarChartRenderer.drawLegend(colorIrregular, colorRegular);
+        HBox chartLegend = customBarChartRenderer.createLegend(colorIrregular, colorRegular);
         yearViewContainer.getChildren().clear();
         yearViewContainer.getChildren().addAll(header, chartContainer, chartLegend);
-        VBox.setMargin(chartContainer, new Insets(0,0,15,0));
+        VBox.setMargin(chartContainer, new Insets(0,0,10,0));
         yearViewContainer.setAlignment(Pos.TOP_CENTER);
 
         prevYearButton.setOnAction(_ -> {
-            if (currentYear < 2000) return;
             currentYear -= 1;
+            nextYearButton.setDisable(false);
+            if (currentYear == 2000) prevYearButton.setDisable(true);
             currentYearLabel.setText(String.valueOf(currentYear));
             customBarChartRenderer.drawChart(chartContainer, expenses, currentYear, colorIrregular, colorRegular);
             System.out.println(chartContainer.getHeight());
         });
 
         nextYearButton.setOnAction(_ -> {
-            if (currentYear == LocalDate.now().getYear()) return;
             currentYear += 1;
+            if (currentYear == LocalDate.now().getYear()) nextYearButton.setDisable(true);
+            prevYearButton.setDisable(false);
             currentYearLabel.setText(String.valueOf(currentYear));
             customBarChartRenderer.drawChart(chartContainer, expenses, currentYear, colorIrregular, colorRegular);
         });
@@ -179,8 +189,8 @@ public class MainSceneController {
     private HBox createExpensesChart(ArrayList<Transaction> expenses) {
         Map<String, Double> categorySum = new HashMap<>();
         double totalSum = 0.0;
-        double chartWidth = 300;
-        double chartHeight = 300;
+        double chartWidth = 280;
+        double chartHeight = 320;
 
         // group categories and calculating sum
         for (Transaction expense : expenses) {

@@ -67,7 +67,7 @@ public class CustomBarChartRenderer {
     }
 
     private StackPane createBarSegment(double value, double maxTotal, Color color) {
-        double height = maxTotal > 0 ? 200 * value / maxTotal : 0;
+        double height = maxTotal > 0 ? 190 * value / maxTotal : 0;
 
         Rectangle rectangle = new Rectangle(40, height);
         rectangle.setFill(color);
@@ -75,7 +75,6 @@ public class CustomBarChartRenderer {
         rectangle.setArcHeight(5);
 
         Label label = new Label(String.format("%.0f", value));
-        label.setTextFill(Color.WHITE);
         label.getStyleClass().add("custom-bar-chart-label");
 
         StackPane pane = new StackPane(rectangle, label);
@@ -83,13 +82,15 @@ public class CustomBarChartRenderer {
         return pane;
     }
 
-    public HBox drawLegend(Color color1, Color color2) {
+    public HBox createLegend(Color color1, Color color2) {
         Rectangle rec1 = new Rectangle(10,10);
         rec1.setFill(color1);
         Rectangle rec2 = new Rectangle(10,10);
         rec2.setFill(color2);
         Label label1 = new Label("irregular");
+        label1.getStyleClass().add("legend-label");
         Label label2 = new Label("regular");
+        label2.getStyleClass().add("legend-label");
 
         HBox legend = new HBox(rec1, label1, rec2, label2);
         legend.setAlignment(Pos.CENTER);
