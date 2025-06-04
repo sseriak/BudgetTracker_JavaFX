@@ -48,13 +48,6 @@
   "category" : "Food",
   "chargedFrom" : "Deutsche Bank"
 }, {
-  "id" : "c8628651-26a4-44ea-989c-d3569f332807",
-  "amount" : -6.17,
-  "date" : [ 2024, 1, 7 ],
-  "regular" : true,
-  "category" : "Food",
-  "chargedFrom" : "Deutsche Bank"
-}, {
   "id" : "7feda204-6b01-429a-bab1-0e2734dff5de",
   "amount" : -17.52,
   "date" : [ 2024, 1, 15 ],

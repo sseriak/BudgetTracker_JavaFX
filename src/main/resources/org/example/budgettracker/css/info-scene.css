@@ -170,6 +170,13 @@
     -fx-border-width: 2 0 0 0; /* Толщина только снизу */
 }
 
+.table-header-button {
+    -fx-border-width: 0;
+    -fx-text-fill: -base-color;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
 .account-choice-box {
     -fx-font-size: 12px;
     -fx-font-weight: normal;

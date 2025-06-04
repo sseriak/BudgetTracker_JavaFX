@@ -11,6 +11,16 @@ public class DataFilterManager {
     private LocalDate endDate;
     private String transactionType;
     private String transactionAccount;
+    public enum SortOption {
+        DATE_ASC,
+        DATE_DESC,
+        CATEGORY_ASC,
+        CATEGORY_DESC,
+        AMOUNT_ASC,
+        AMOUNT_DESC
+    }
+
+    private SortOption sortOption;
 
     public DataFilterManager(DataManager dataManager) {
         this.dataManager = dataManager;
@@ -18,6 +28,7 @@ public class DataFilterManager {
         startDate = endDate.withDayOfMonth(1);
         transactionType = "all";
         transactionAccount = "All accounts";
+        sortOption = SortOption.DATE_DESC;
     }
 
     public void setStartDate(LocalDate startDate) {
@@ -59,7 +70,7 @@ public class DataFilterManager {
                     }
                     return false;
                 })
-                .sorted(Comparator.comparing(Transaction::getDate).reversed())
+                .sorted(getComparator())
                 .collect(Collectors.toCollection(ArrayList::new));
     }
 
@@ -67,5 +78,26 @@ public class DataFilterManager {
         return transactions.stream()
                 .mapToDouble(Transaction::getAmount)
                 .sum();
+    }
+
+
+    public void setSortOption(SortOption value) {
+        this.sortOption = value;
+    }
+
+    public SortOption getSortOption() {
+       return this.sortOption;
+    }
+
+
+    private Comparator<Transaction> getComparator() {
+        return switch (sortOption) {
+            case DATE_ASC -> Comparator.comparing(Transaction::getDate);
+            case DATE_DESC -> Comparator.comparing(Transaction::getDate).reversed();
+            case CATEGORY_ASC -> Comparator.comparing(Transaction::getCategory);
+            case CATEGORY_DESC -> Comparator.comparing(Transaction::getCategory).reversed();
+            case AMOUNT_ASC -> Comparator.comparing(Transaction::getAmount);
+            case AMOUNT_DESC -> Comparator.comparing(Transaction::getAmount).reversed();
+        };
     }
 }

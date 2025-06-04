@@ -176,6 +176,37 @@ public class InfoSceneController {
         renderTable();
     }
 
+    @FXML
+    private void onDateHeaderButtonClick() {
+        if (dataFilterManager.getSortOption() == DataFilterManager.SortOption.DATE_DESC) {
+            dataFilterManager.setSortOption(DataFilterManager.SortOption.DATE_ASC);
+        } else {
+            dataFilterManager.setSortOption(DataFilterManager.SortOption.DATE_DESC);
+        }
+        renderTable();
+    }
+
+    @FXML
+    private void onAmountHeaderButtonClick() {
+        if (dataFilterManager.getSortOption() == DataFilterManager.SortOption.AMOUNT_ASC) {
+            dataFilterManager.setSortOption(DataFilterManager.SortOption.AMOUNT_DESC);
+        } else {
+            dataFilterManager.setSortOption(DataFilterManager.SortOption.AMOUNT_ASC);
+        }
+        renderTable();
+    }
+
+    @FXML
+    private void onCategoryHeaderButtonClick() {
+        if (dataFilterManager.getSortOption() == DataFilterManager.SortOption.CATEGORY_ASC) {
+            dataFilterManager.setSortOption(DataFilterManager.SortOption.CATEGORY_DESC);
+        } else {
+            dataFilterManager.setSortOption(DataFilterManager.SortOption.CATEGORY_ASC);
+        }
+        renderTable();
+    }
+
+
     private void setActiveButton(Button button, List<Button> buttonList) {
         for (Button btn : buttonList) {
             btn.getStyleClass().remove("is-active");

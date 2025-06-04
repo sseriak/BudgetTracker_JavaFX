@@ -577,12 +577,10 @@ public class MainSceneController {
         renderChart();
     }
 
-
     private void setActiveButton(Button button, List<Button> buttonList) {
         for (Button btn : buttonList) {
             btn.getStyleClass().remove("is-active");
         }
         button.getStyleClass().add("is-active");
     }
-
 }
