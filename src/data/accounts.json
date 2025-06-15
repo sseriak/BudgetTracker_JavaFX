@@ -9,13 +9,13 @@
 }, {
   "id" : "fb424361-702e-4680-be60-4cae30f002ef",
   "name" : "Deutsche Bank",
-  "currentAmount" : 1100.0
+  "currentAmount" : 500.0
 }, {
   "id" : "03056971-0cf9-485a-9eb9-5e8c2839c150",
   "name" : "Revolut",
-  "currentAmount" : 970.01
+  "currentAmount" : 958.9
 }, {
   "id" : "d8ed7d04-c452-41aa-bc2b-8dba50c7f959",
   "name" : "Sparkasse",
-  "currentAmount" : 2063.0
+  "currentAmount" : 2000.0
 } ]

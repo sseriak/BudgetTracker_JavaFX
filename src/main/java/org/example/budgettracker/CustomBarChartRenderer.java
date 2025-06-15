@@ -26,7 +26,6 @@ public class CustomBarChartRenderer {
 
         for (Expense expense : expenses) {
             if (expense.getDate().getYear() == selectedYear) {
-                System.out.println("check");
                 Month month = expense.getDate().getMonth();
                 monthlyData.putIfAbsent(month, new double[2]);
                 if (expense.isRegular()) {

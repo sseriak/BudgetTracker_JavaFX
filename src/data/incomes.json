@@ -12,4 +12,137 @@
   "regular" : false,
   "category" : "Salary",
   "depositTo" : "Sparkasse"
+}, {
+  "id" : "c55bb7a3-235b-47f0-a609-367c6c9a170d",
+  "amount" : 1900.0,
+  "date" : [ 2024, 1, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "045fab24-2174-4c79-84b5-3467561ea084",
+  "amount" : 1900.0,
+  "date" : [ 2024, 2, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "91a86436-dd18-4183-8fd9-13b6dfcdedd4",
+  "amount" : 1900.0,
+  "date" : [ 2024, 3, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "6553960e-cb30-4054-a272-278d0bb4a904",
+  "amount" : 1900.0,
+  "date" : [ 2024, 4, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "1516bb5a-9ed8-4210-abe3-8d2c846865be",
+  "amount" : 1900.0,
+  "date" : [ 2024, 5, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "75fccf0c-6b21-41f1-b089-b052a3ae4a65",
+  "amount" : 1900.0,
+  "date" : [ 2024, 6, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "ae7bf4b0-0e86-4bb4-905a-80756cabd021",
+  "amount" : 1900.0,
+  "date" : [ 2024, 7, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "813f91e7-dbef-4980-ae61-44a6517867a0",
+  "amount" : 1900.0,
+  "date" : [ 2024, 8, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "41db73be-8ea6-40be-aef3-cb8906fc213e",
+  "amount" : 1900.0,
+  "date" : [ 2024, 9, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "b435f450-fe97-43f9-a9c9-b15657e173c1",
+  "amount" : 1900.0,
+  "date" : [ 2024, 10, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "2665630c-9744-4015-badc-df3f5eb8546e",
+  "amount" : 1900.0,
+  "date" : [ 2024, 11, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "2893b235-4222-41df-8e6a-6920812177d0",
+  "amount" : 1900.0,
+  "date" : [ 2024, 11, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "1026ff30-8cf2-408f-a416-138cdd36c04c",
+  "amount" : 1900.0,
+  "date" : [ 2024, 12, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "8aa93333-ec42-43ed-9645-d919f8cf1bcd",
+  "amount" : 2000.0,
+  "date" : [ 2025, 1, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "c5954704-95dd-4012-b360-c58fdb07d71e",
+  "amount" : 2000.0,
+  "date" : [ 2025, 2, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "b689d1cb-776d-481f-abcb-940037f7783f",
+  "amount" : 2000.0,
+  "date" : [ 2025, 3, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "7471b36f-fcee-4f40-974f-1afc4cf5908b",
+  "amount" : 2000.0,
+  "date" : [ 2025, 4, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "43a7f4d2-6b66-42c4-b560-359e891471a0",
+  "amount" : 2000.0,
+  "date" : [ 2025, 5, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
+}, {
+  "id" : "8cc9520e-9931-4c26-a522-f690f5e29673",
+  "amount" : 2000.0,
+  "date" : [ 2025, 6, 1 ],
+  "regular" : false,
+  "category" : "Salary",
+  "depositTo" : "Sparkasse"
 } ]

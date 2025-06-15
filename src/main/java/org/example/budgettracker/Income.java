@@ -15,8 +15,4 @@ public class Income extends Transaction {
     public String getDepositTo() {
         return depositTo;
     }
-
-    public void setDepositTo(String depositTo) {
-        this.depositTo = depositTo;
-    }
 }

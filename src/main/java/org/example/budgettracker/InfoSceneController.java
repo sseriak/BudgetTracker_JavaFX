@@ -117,7 +117,8 @@ public class InfoSceneController {
             tableContainer.getChildren().add(createTableRow(transaction));
         }
 
-        balanceLabel.setText(String.valueOf(dataFilterManager.calculateBalance(transactions)));
+        balanceLabel.setText(String.format("%.2f", dataFilterManager.calculateBalance(transactions)) + " €");
+
     }
 
     @FXML

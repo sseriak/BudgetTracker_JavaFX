@@ -15,8 +15,4 @@ public class Expense extends Transaction {
     public String getChargedFrom() {
         return chargedFrom;
     }
-
-    public void setChargedFrom(String chargedFrom) {
-        this.chargedFrom = chargedFrom;
-    }
 }

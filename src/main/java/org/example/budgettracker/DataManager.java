@@ -40,14 +40,12 @@ public class DataManager {
         incomes.add(income);
         saveIncomes();
         transactions.add(income);
-//        transactions = loadTransactions();
     }
 
     public void deleteIncome(String id) {
         incomes.removeIf(income -> income.getId().equals(id));
         saveIncomes();
         transactions.removeIf(transaction -> transaction.getId().equals(id));
-//        transactions = loadTransactions();
     }
 
     public ArrayList<Income> getIncomes() {
@@ -67,7 +65,6 @@ public class DataManager {
         try (Reader reader = new FileReader(INCOMES_FILE_NAME)) {
             return objectMapper.readValue(reader, new TypeReference<>() {});
         } catch (IOException e) {
-//            e.printStackTrace();
             System.err.println("File not found or corrupted. Create a new list");
             return new ArrayList<>();
         }
@@ -79,14 +76,12 @@ public class DataManager {
         expenses.add(expense);
         saveExpenses();
         transactions.add(expense);
-//        transactions = loadTransactions();
     }
 
     public void deleteExpense(String id) {
         expenses.removeIf(expense -> expense.getId().equals(id));
         saveExpenses();
         transactions.removeIf(transaction -> transaction.getId().equals(id));
-//        transactions = loadTransactions();
     }
 
     public ArrayList<Expense> getExpenses() {
@@ -106,7 +101,6 @@ public class DataManager {
         try (Reader reader = new FileReader(EXPENSES_FILE_NAME)) {
             return objectMapper.readValue(reader, new TypeReference<>() {});
         } catch (IOException e) {
-            e.printStackTrace();
             System.err.println("File not found or corrupted. Create a new list");
             return new ArrayList<>();
         }

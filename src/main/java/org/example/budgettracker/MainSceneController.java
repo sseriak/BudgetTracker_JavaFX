@@ -395,24 +395,32 @@ public class MainSceneController {
 
         saveNewIncomeButton.setOnAction(_ -> {
             if (incomeAmount.getText().isBlank() || datePicker.getValue() == null) return;
-            dataManager.addIncome(new Income(
-                    Double.parseDouble(incomeAmount.getText()),
-                    datePicker.getValue(),
-                    false,
-                    sourceOfIncome.getValue(),
-                    depositToChoiceBox.getValue()
-            ));
 
-            for (Account account : accounts) {
-                if (account.getName().equals(depositToChoiceBox.getValue())) {
-                    account.add(Double.parseDouble(incomeAmount.getText()));
-                    dataManager.saveAccounts();
-                    break;
+            try {
+                double amount = Double.parseDouble(incomeAmount.getText());
+
+                dataManager.addIncome(new Income(
+                        amount,
+                        datePicker.getValue(),
+                        false,
+                        sourceOfIncome.getValue(),
+                        depositToChoiceBox.getValue()
+                ));
+
+                for (Account account : accounts) {
+                    if (account.getName().equals(depositToChoiceBox.getValue())) {
+                        account.add(Double.parseDouble(incomeAmount.getText()));
+                        dataManager.saveAccounts();
+                        break;
+                    }
                 }
-            }
 
-            loadAccounts();
-            renderAccountList();
+                loadAccounts();
+                renderAccountList();
+
+            } catch (NumberFormatException e) {
+                System.out.println("Enter the correct number");
+            }
 
             incomeAmount.clear();
             datePicker.setValue(null);
@@ -464,26 +472,34 @@ public class MainSceneController {
 
         saveNewExpenseButton.setOnAction(_ -> {
             if (expenseAmount.getText().isBlank() || datePicker.getValue() == null) return;
-            boolean isExpenseRegular = regularityChoiceBox.getValue().equals("Regular");
-            dataManager.addExpense(new Expense(
-                    Double.parseDouble(expenseAmount.getText()) * -1,
-                    datePicker.getValue(),
-                    isExpenseRegular,
-                    categoryChoiceBox.getValue(),
-                    chargedFromChoiceBox.getValue()
-            ));
 
-            renderChart();
+            try {
+                double amount = Double.parseDouble(expenseAmount.getText());
 
-            for (Account account : accounts) {
-                if (account.getName().equals(chargedFromChoiceBox.getValue())) {
-                    account.charge(Double.parseDouble(expenseAmount.getText()));
-                    dataManager.saveAccounts();
-                    break;
+                boolean isExpenseRegular = regularityChoiceBox.getValue().equals("Regular");
+                dataManager.addExpense(new Expense(
+                        amount * -1,
+                        datePicker.getValue(),
+                        isExpenseRegular,
+                        categoryChoiceBox.getValue(),
+                        chargedFromChoiceBox.getValue()
+                ));
+
+                renderChart();
+
+                for (Account account : accounts) {
+                    if (account.getName().equals(chargedFromChoiceBox.getValue())) {
+                        account.charge(Double.parseDouble(expenseAmount.getText()));
+                        dataManager.saveAccounts();
+                        break;
+                    }
                 }
-            }
 
-            loadAccounts();
+                loadAccounts();
+
+            } catch (NumberFormatException e) {
+                System.out.println("Enter the correct number");
+            }
 
             expenseAmount.clear();
             datePicker.setValue(null);
@@ -551,14 +567,20 @@ public class MainSceneController {
 
     @FXML
     private void onWeekClick() {
+        fromDatePicker.setValue(null);
+        toDatePicker.setValue(null);
         dataFilterManager.setStartDate(LocalDate.now().minusDays(6));
+        dataFilterManager.setEndDate(LocalDate.now());
         setActiveButton(weekButton, dateButtons);
         renderChart();
     }
 
     @FXML
     private void onMonthClick() {
+        fromDatePicker.setValue(null);
+        toDatePicker.setValue(null);
         dataFilterManager.setStartDate(LocalDate.now().withDayOfMonth(1));
+        dataFilterManager.setEndDate(LocalDate.now());
         setActiveButton(monthButton, dateButtons);
         renderChart();
     }

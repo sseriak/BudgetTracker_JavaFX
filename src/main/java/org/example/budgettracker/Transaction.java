@@ -36,16 +36,8 @@ public abstract class Transaction {
         return date;
     }
 
-    public void setDate(LocalDate date) {
-        this.date = date;
-    }
-
     public boolean isRegular() {
         return regular;
-    }
-
-    public void setRegular(boolean regular) {
-        this.regular = regular;
     }
 
     public String getCategory() {
