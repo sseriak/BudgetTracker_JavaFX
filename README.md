@@ -86,8 +86,16 @@ Maven
 
 Screenshots
 
-
-
+- Main view ![Main](screenshots/BudgetTracker_Main.png)
+- Main view - pick date ![Main](screenshots/BudgetTracker_Main_Pick-date.png)
+- Main view - add expense ![Main](screenshots/BudgetTracker_Main_Add-expense.png)
+- Main view - add income ![Main](screenshots/BudgetTracker_Main_Add-income.png)
+- Main view - change view ![Main](screenshots/BudgetTracker_Main_Change-view.png)
+- Info view - filter incomes ![Info](screenshots/BudgetTracker_Info_Filter-incomes.png)
+- Info view - filter expenses ![Info](screenshots/BudgetTracker_Info_Filter-expenses.png)
+- Info view - delete transaction ![Info](screenshots/BudgetTracker_Info_Delete-transaciton.png)
+- Setup view - edit account ![Setup](screenshots/BudgetTracker_Setup_Change-account.png)
+- Setup view - add exprense category ![Setup](screenshots/BudgetTracker_Setup_Add-expense-category.png)
 
 Key Features
 
